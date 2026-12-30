@@ -1,8 +1,8 @@
-﻿using Azure.Core;
+﻿using System.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
+using SmsGatewayMonitoringSystem.Helpers;
 using SmsGatewayMonitoringSystem.Models;
 using SmsGatewayMonitoringSystem.Services;
-using System.Diagnostics;
 
 namespace SmsGatewayMonitoringSystem.Controllers
 {
@@ -34,8 +34,19 @@ namespace SmsGatewayMonitoringSystem.Controllers
                 new
                 {
                     PageOffset = request.Start,
-                    PageLimit = request.Length
+                    PageLimit = request.Length,
+
+                    SearchValue = request.SearchValue,
+                    EmailType = request.EmailType
                 });
+
+            foreach (var item in result.Data)
+            {
+                item.CreatedDate =
+                    StringHelper.LongDate(item.CreatedDate);
+
+                item.EmailTypeDesc = StringHelper.GetEmailTypeDescription(item.EmailType);
+            }
 
             var response = new
             {
@@ -49,32 +60,53 @@ namespace SmsGatewayMonitoringSystem.Controllers
 
         [HttpPost]
         public async Task<IActionResult> Log(
-            //string? recipientEmail,
-            //string? status,
-            //DateTime? dateFrom,
-            //DateTime? dateTo,
-            //int pageNumber = 1,
-            //int pageSize = 25)
             [FromBody] DataTableRequest request
         )
         {
+            DateTime? dateFrom = null;
+            DateTime? dateTo = null;
+
+            switch (request.DateFilter?.ToLower())
+            {
+                case "today":
+                    dateFrom = DateTime.Today;
+                    dateTo = DateTime.Today.AddDays(1);
+                    break;
+
+                case "7":
+                    dateFrom = DateTime.Today.AddDays(-7);
+                    dateTo = DateTime.Today.AddDays(1);
+                    break;
+
+                case "30":
+                    dateFrom = DateTime.Today.AddDays(-30);
+                    dateTo = DateTime.Today.AddDays(1);
+                    break;
+
+                case "all":
+                default:
+                    dateFrom = null;
+                    dateTo = null;
+                    break;
+            }
+
             var result = await _db.QueryPaged<EmailLogVm>(
                 "Portal_EmailLog_Search",
-                //new
-                //{
-                //    RecipientEmail = recipientEmail,
-                //    Status = status,
-                //    DateFrom = dateFrom,
-                //    DateTo = dateTo,
-                //    PageNumber = pageNumber,
-                //    PageSize = pageSize
-                //});
-
                 new
                 {
                     PageOffset = request.Start,
-                    PageLimit = request.Length
+                    PageLimit = request.Length,
+                    
+                    SearchValue = request.SearchValue,
+                    DateFrom = dateFrom,
+                    DateTo = dateTo
                 });
+
+            foreach (var item in result.Data)
+            {
+                item.SentDateTime =
+                    StringHelper.LongDate(item.SentDateTime);
+            }
 
             //ViewBag.PageNumber = pageNumber;
             //ViewBag.PageSize = pageSize;

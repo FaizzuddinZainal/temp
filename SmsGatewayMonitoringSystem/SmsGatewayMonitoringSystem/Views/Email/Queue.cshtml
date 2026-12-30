@@ -21,12 +21,14 @@
         </p>
     </div>
 
+    @*
     <button type="button"
             class="queue-refresh-btn"
             id="refreshQueue">
         <span>↻</span>
         Refresh queue
     </button>
+    *@
 
 </div>
 
@@ -121,28 +123,24 @@
             <span class="queue-search-icon">⌕</span>
 
             <input type="text"
-                   id="queueSearch"
+                   id="logSearch"
                    class="queue-search"
-                   placeholder="Search recipient, subject, or message ID"
+                   placeholder="Search email, customer name, account number, account group, account type, maturity date, batch file or ref no."
                    autocomplete="off" />
 
         </div>
 
         <div class="queue-filters">
 
-            <select id="statusFilter"
+            <!-- Email Type Filter -->
+            <select id="logEmailTypeFilter"
                     class="queue-filter-select">
-                <option value="">All statuses</option>
-                <option value="Pending">Pending</option>
-                <option value="Retrying">Retrying</option>
-            </select>
 
-            <select id="priorityFilter"
-                    class="queue-filter-select">
-                <option value="">All priorities</option>
-                <option value="High">High</option>
-                <option value="Normal">Normal</option>
-                <option value="Low">Low</option>
+                <option value="all">All email types</option>
+                <option value="AP">Placement</option>
+                <option value="AR">Renewal</option>
+                <option value="AM">Maturity</option>
+
             </select>
 
         </div>
@@ -157,12 +155,17 @@
 
             <thead>
                 <tr>
-                    <th>QUEUE ID</th>
-                    <th>CUSTOMER NAME</th>
-                    <th>ACCOUNT NUMBER</th>
+                    <th>GUID</th>
                     <th>EMAIL TYPE</th>
                     <th>EMAIL ADDRESS</th>
-                    <th>CREATION DATE</th>
+                    <th>CUSTOMER NAME</th>
+                    <th>ACCOUNT NUMBER</th>
+                    <th>ACCOUNT GROUP</th>
+                    <th>ACCOUNT TYPE</th>
+                    <th>MATURITY DATE</th>
+                    <th>BATCH FILE</th>
+                    <th>REFERENCE NO</th>
+                    <th>QUEUED AT</th>
                 </tr>
             </thead>
 
@@ -350,7 +353,7 @@
 
     </div>
 
-
+    @*
     <!-- Table Footer -->
     <div class="queue-table-footer">
 
@@ -379,10 +382,11 @@
         </div>
 
     </div>
+    *@
 
 </section>
 
-
+@*
 <!-- ========================================
      QUEUE INFORMATION
 ======================================== -->
@@ -391,7 +395,7 @@
     Queue refreshes every 30 seconds.
     Next-attempt times are shown in UTC.
 </div>
-
+*@
 
 @* @section Scripts {
 <script>
@@ -517,11 +521,11 @@ document.addEventListener("DOMContentLoaded", function () {
 } *@
 
 <script>
+    // ==========================================
+    // DATATABLE INITIALIZATION
+    // ==========================================
     $(document).ready(function () {
         var table = $('#queueTable').DataTable({
-            // columnDefs: [
-            //     { orderable: false, targets: 0 } disables sort on first column
-            // ],
             processing: true,
             serverSide: true,
 
@@ -529,15 +533,22 @@ document.addEventListener("DOMContentLoaded", function () {
                 url: '@Url.Action("Queue", "Email")',
                 type: "POST",
                 contentType: 'application/json',
+                
                 data: function (d) {
+                    d.searchValue = $('#logSearch').val();
+                    d.emailType = $('#logEmailTypeFilter').val();
+
                     return JSON.stringify(d);
                 },
+
                 beforeSend: function () {
                     // showSpinner();
                 },
+
                 complete: function () {
                     // fadeSpinner();
                 },
+
                 error: function (xhr) {
                     console.error('AJAX error', xhr);
                     // fadeSpinner();
@@ -545,18 +556,43 @@ document.addEventListener("DOMContentLoaded", function () {
             },
             columns: [
                 { data: 'guid' },
+                { data: 'emailTypeDesc' },
+                { data: 'recipientEmail' },
                 { data: 'customerName' },
                 { data: 'accountNumber' },
-                { data: 'emailType' },
-                { data: 'recipientEmail' },
+                { data: 'accountGroup' },
+                { data: 'accountType' },
+                { data: 'maturityDate' },
+                { data: 'batchFile' },
+                { data: 'refNo' },
                 { data: 'createdDate' },
             ],
+
             paging: true,
             searching: false,
             info: true,
             lengthChange: true,
-            lengthMenu: [[5, 10, 25, 50, 1000000], [5, 10, 25, 50, "All"]],
-            pageLength: 10,
+
+            lengthMenu: [
+                [5, 10, 25, 50, 1000000],
+                [5, 10, 25, 50, 'All']
+            ],
+
+            pageLength: 10
+        });
+
+        // ==========================================
+        // SEARCH FILTER
+        // ==========================================
+        $('#logSearch').on('keyup', function () {
+            table.ajax.reload();
+        });
+
+        // ==========================================
+        // EMAIL TYPE FILTER
+        // ==========================================
+        $('#logEmailTypeFilter').on('change', function () {
+            table.ajax.reload();
         });
      })
 </script>

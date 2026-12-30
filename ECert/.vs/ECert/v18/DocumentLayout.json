@@ -3,20 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\temp_project\\temp\\ECert\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{884F6131-7818-4371-B640-5EE60B64A2CA}|ECert\\ECert.csproj|c:\\users\\user\\desktop\\temp_project\\temp\\ecert\\ecert\\crons\\cronjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{884F6131-7818-4371-B640-5EE60B64A2CA}|ECert\\ECert.csproj|solutionrelative:ecert\\crons\\cronjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{884F6131-7818-4371-B640-5EE60B64A2CA}|ECert\\ECert.csproj|c:\\users\\user\\desktop\\temp_project\\temp\\ecert\\ecert\\helpers\\stringhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{884F6131-7818-4371-B640-5EE60B64A2CA}|ECert\\ECert.csproj|solutionrelative:ecert\\helpers\\stringhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{884F6131-7818-4371-B640-5EE60B64A2CA}|ECert\\ECert.csproj|c:\\users\\user\\desktop\\temp_project\\temp\\ecert\\ecert\\services\\dbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{884F6131-7818-4371-B640-5EE60B64A2CA}|ECert\\ECert.csproj|solutionrelative:ecert\\services\\dbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{884F6131-7818-4371-B640-5EE60B64A2CA}|ECert\\ECert.csproj|c:\\users\\user\\desktop\\temp_project\\temp\\ecert\\ecert\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{884F6131-7818-4371-B640-5EE60B64A2CA}|ECert\\ECert.csproj|solutionrelative:ecert\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{884F6131-7818-4371-B640-5EE60B64A2CA}|ECert\\ECert.csproj|c:\\users\\user\\desktop\\temp_project\\temp\\ecert\\ecert\\services\\pdfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{884F6131-7818-4371-B640-5EE60B64A2CA}|ECert\\ECert.csproj|solutionrelative:ecert\\services\\pdfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{884F6131-7818-4371-B640-5EE60B64A2CA}|ECert\\ECert.csproj|c:\\users\\user\\desktop\\temp_project\\temp\\ecert\\ecert\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{884F6131-7818-4371-B640-5EE60B64A2CA}|ECert\\ECert.csproj|solutionrelative:ecert\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{884F6131-7818-4371-B640-5EE60B64A2CA}|ECert\\ECert.csproj|c:\\users\\user\\desktop\\temp_project\\temp\\ecert\\ecert\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{884F6131-7818-4371-B640-5EE60B64A2CA}|ECert\\ECert.csproj|solutionrelative:ecert\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{884F6131-7818-4371-B640-5EE60B64A2CA}|ECert\\ECert.csproj|c:\\users\\user\\desktop\\temp_project\\temp\\ecert\\ecert\\crons\\cronjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{884F6131-7818-4371-B640-5EE60B64A2CA}|ECert\\ECert.csproj|solutionrelative:ecert\\crons\\cronjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{884F6131-7818-4371-B640-5EE60B64A2CA}|ECert\\ECert.csproj|c:\\users\\user\\desktop\\temp_project\\temp\\ecert\\ecert\\services\\dbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{884F6131-7818-4371-B640-5EE60B64A2CA}|ECert\\ECert.csproj|solutionrelative:ecert\\services\\dbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,7 +34,7 @@
       "DocumentGroups": [
         {
           "DockedHeight": 316,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Bookmark",
@@ -58,7 +66,35 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PdfService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\temp_project\\temp\\ECert\\ECert\\Services\\PdfService.cs",
+              "RelativeDocumentMoniker": "ECert\\Services\\PdfService.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\temp_project\\temp\\ECert\\ECert\\Services\\PdfService.cs",
+              "RelativeToolTip": "ECert\\Services\\PdfService.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAswFQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T17:22:28.167Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "StringHelper.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\temp_project\\temp\\ECert\\ECert\\Helpers\\StringHelper.cs",
+              "RelativeDocumentMoniker": "ECert\\Helpers\\StringHelper.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\temp_project\\temp\\ECert\\ECert\\Helpers\\StringHelper.cs",
+              "RelativeToolTip": "ECert\\Helpers\\StringHelper.cs",
+              "ViewState": "AgIAAD0BAAAAAAAAAAAqwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T17:21:36.392Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "CronJob.cs",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\temp_project\\temp\\ECert\\ECert\\Crons\\CronJob.cs",
               "RelativeDocumentMoniker": "ECert\\Crons\\CronJob.cs",
@@ -72,7 +108,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
               "Title": "DbService.cs",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\temp_project\\temp\\ECert\\ECert\\Services\\DbService.cs",
               "RelativeDocumentMoniker": "ECert\\Services\\DbService.cs",
@@ -85,28 +121,30 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\temp_project\\temp\\ECert\\ECert\\appsettings.json",
               "RelativeDocumentMoniker": "ECert\\appsettings.json",
               "ToolTip": "C:\\Users\\User\\Desktop\\temp_project\\temp\\ECert\\ECert\\appsettings.json",
               "RelativeToolTip": "ECert\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABFAAAAAAAAAA==",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAEYAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2026-11-10T02:46:12.424Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\temp_project\\temp\\ECert\\ECert\\Program.cs",
               "RelativeDocumentMoniker": "ECert\\Program.cs",
               "ToolTip": "C:\\Users\\User\\Desktop\\temp_project\\temp\\ECert\\ECert\\Program.cs",
               "RelativeToolTip": "ECert\\Program.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABsAAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-10T01:52:42.037Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             }
           ]

@@ -2,18 +2,13 @@
 {
     public class EmailLogVm
     {
-        public long Guid { get; set; }
-        public string ReferenceNo { get; set; } = "";
-        public string ApplicationName { get; set; } = "";
-        public string ToEmail { get; set; } = "";
-        public string Subject { get; set; } = "";
-        public string Status { get; set; } = "";
-        public string ErrorCode { get; set; } = "";
-        public string ErrorDescription { get; set; } = "";
+        public int GUID { get; set; }
+        public string? EmailAddress { get; set; }
+        public string? RefNo { get; set; }
+        public string? EmailSubject { get; set; }
+        public string? Status { get; set; }
+        public string? ErrorCode { get; set; }
+        public string? ErrorDescription { get; set; }
         public string? SentDateTime { get; set; }
-
-        // Pagination
-        //public int TotalRecords { get; set; }
-        //public int FilteredRecords { get; set; }
     }
 }

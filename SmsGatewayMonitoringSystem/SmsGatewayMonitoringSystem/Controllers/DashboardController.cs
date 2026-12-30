@@ -1,8 +1,7 @@
-﻿using Microsoft.AspNetCore.Authorization;
+﻿using System.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
 using SmsGatewayMonitoringSystem.Models;
 using SmsGatewayMonitoringSystem.Services;
-using System.Diagnostics;
 
 namespace SmsGatewayMonitoringSystem.Controllers
 {
@@ -15,19 +14,14 @@ namespace SmsGatewayMonitoringSystem.Controllers
         {
             _db = db;
         }
-        
+
         public async Task<IActionResult> Index()
         {
-            var dashboard =
-                await _db.QueryFirstOrDefault<DashboardVm>(
-                    "Portal_DashboardSummary",
-                    new { });
+            var dashboard = new DashboardVm();
 
-            dashboard ??= new DashboardVm();
-
-            dashboard.RecentEmails = (
-                await _db.Query<EmailLogVm>(
-                    "Portal_Recent",
+            dashboard.Jobs = (
+                await _db.Query<JobVm>(
+                    "Portal_Health_Check",
                     new { }
                 )).ToList();
 

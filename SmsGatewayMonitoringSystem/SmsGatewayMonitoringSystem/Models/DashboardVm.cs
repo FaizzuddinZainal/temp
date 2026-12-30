@@ -2,10 +2,14 @@
 {
     public class DashboardVm
     {
-        public int TotalEmail { get; set; }
-        public int SuccessEmail { get; set; }
-        public int FailedEmail { get; set; }
-        public int PendingEmail { get; set; }
-        public List<EmailLogVm> RecentEmails { get; set; } = [];
+        public List<JobVm> Jobs { get; set; } = new();
+    }
+
+    public class JobVm
+    {
+        public string? JobId { get; set; }
+        public string? JobName { get; set; }
+        public string? LastRunAt { get; set; }
+        public string? HealthStatus { get; set; }
     }
 }

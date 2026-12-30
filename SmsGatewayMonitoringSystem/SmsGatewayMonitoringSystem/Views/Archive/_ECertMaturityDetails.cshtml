@@ -62,7 +62,7 @@
         </div>
 
         <div class="ecert-field">
-            <label>Sent Date</label>
+            <label>Sent Attempt At</label>
             <span>@DisplayValue(Model.SentDateTime)</span>
         </div>
 
@@ -89,6 +89,20 @@
     </div>
 
     <div class="ecert-content-section">
+
+        <label>Email Subject</label>
+
+        <div class="ecert-content-box">
+            @if (string.IsNullOrWhiteSpace(Model.EmailSubject))
+            {
+                <span>-</span>
+            }
+            else
+            {
+                @Model.EmailSubject
+            }
+        </div>
+
         <label>Email Content</label>
 
         <div class="ecert-content-box">

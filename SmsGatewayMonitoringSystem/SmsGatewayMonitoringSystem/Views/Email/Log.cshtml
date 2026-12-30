@@ -21,13 +21,14 @@
         </p>
     </div>
 
+    @*
     <button type="button"
             class="queue-refresh-btn"
             id="exportCsv">
         <span>⇩</span>
         Export CSV
     </button>
-
+    *@
 </div>
 
 @*
@@ -122,29 +123,18 @@
             <input type="text"
                    id="logSearch"
                    class="queue-search"
-                   placeholder="Search recipient, subject, or message ID"
+                   placeholder="Search email, ref no, status, error code, error description or subject"
                    autocomplete="off" />
 
         </div>
 
         <div class="queue-filters">
 
-            <!-- Status Filter -->
-            <select id="logStatusFilter"
-                    class="queue-filter-select">
-
-                <option value="">All statuses</option>
-                <option value="Delivered">Delivered</option>
-                <option value="Bounced">Bounced</option>
-                <option value="Failed">Failed</option>
-
-            </select>
-
             <!-- Date Filter -->
             <select id="logDateFilter"
                     class="queue-filter-select">
 
-                <option value="all">Dec 22–28</option>
+                <option value="all">All dates</option>
                 <option value="today">Today</option>
                 <option value="7">Last 7 days</option>
                 <option value="30">Last 30 days</option>
@@ -163,12 +153,14 @@
 
             <thead>
                 <tr>
-                    <th>LOG ID</th>
+                    <th>GUID</th>
                     <th>EMAIL ADDRESS</th>
-                    <th>SUBJECT</th>
+                    <th>REFERENCE NO</th>
                     <th>DELIVERY STATUS</th>
-                    <th>FAILURE REASON</th>
-                    <th>CREATION DATE</th>
+                    <th>ERROR CODE</th>
+                    <th>ERROR DESCRIPTION</th>
+                    <th>EMAIL SUBJECT</th>
+                    <th>LOGGED AT</th>
                 </tr>
             </thead>
 
@@ -207,243 +199,6 @@
                         </button>
                     </td>
                 </tr>
-
-                <!-- Delivered -->
-                <tr data-status="Delivered" data-date="2026-12-28">
-                    <td class="message-id">MSG-84290</td>
-
-                    <td>
-                        <div class="queue-recipient">
-                            ops@example.com
-                        </div>
-                        <div class="queue-subject">
-                            Weekly operations digest
-                        </div>
-                    </td>
-
-                    <td>
-                        <span class="badge delivered">
-                            ● Delivered
-                        </span>
-                    </td>
-
-                    <td>250 Accepted</td>
-
-                    <td class="time">
-                        Dec 28, 09:41:53
-                    </td>
-
-                    <td>
-                        <button type="button"
-                                class="queue-action-btn"
-                                aria-label="View message MSG-84290">
-                            ···
-                        </button>
-                    </td>
-                </tr>
-
-                <!-- Bounced -->
-                <tr data-status="Bounced" data-date="2026-12-28">
-                    <td class="message-id">MSG-84289</td>
-
-                    <td>
-                        <div class="queue-recipient">
-                            liam.ortiz@example.com
-                        </div>
-                        <div class="queue-subject">
-                            Verify your email address
-                        </div>
-                    </td>
-
-                    <td>
-                        <span class="badge bounced">
-                            ● Bounced
-                        </span>
-                    </td>
-
-                    <td>550 Mailbox not found</td>
-
-                    <td class="time">
-                        Dec 28, 09:40:36
-                    </td>
-
-                    <td>
-                        <button type="button"
-                                class="queue-action-btn"
-                                aria-label="View message MSG-84289">
-                            ···
-                        </button>
-                    </td>
-                </tr>
-
-                <!-- Failed -->
-                <tr data-status="Failed" data-date="2026-12-28">
-                    <td class="message-id">MSG-84288</td>
-
-                    <td>
-                        <div class="queue-recipient">
-                            billing@example.com
-                        </div>
-                        <div class="queue-subject">
-                            Payment receipt
-                        </div>
-                    </td>
-
-                    <td>
-                        <span class="badge failed">
-                            ● Failed
-                        </span>
-                    </td>
-
-                    <td>451 Retry limit reached</td>
-
-                    <td class="time">
-                        Dec 28, 09:39:02
-                    </td>
-
-                    <td>
-                        <button type="button"
-                                class="queue-action-btn"
-                                aria-label="View message MSG-84288">
-                            ···
-                        </button>
-                    </td>
-                </tr>
-
-                <!-- Delivered -->
-                <tr data-status="Delivered" data-date="2026-12-28">
-                    <td class="message-id">MSG-84287</td>
-
-                    <td>
-                        <div class="queue-recipient">
-                            noor.ali@example.com
-                        </div>
-                        <div class="queue-subject">
-                            Reset your password
-                        </div>
-                    </td>
-
-                    <td>
-                        <span class="badge delivered">
-                            ● Delivered
-                        </span>
-                    </td>
-
-                    <td>250 Accepted</td>
-
-                    <td class="time">
-                        Dec 28, 09:38:25
-                    </td>
-
-                    <td>
-                        <button type="button"
-                                class="queue-action-btn"
-                                aria-label="View message MSG-84287">
-                            ···
-                        </button>
-                    </td>
-                </tr>
-
-                <!-- Delivered -->
-                <tr data-status="Delivered" data-date="2026-12-28">
-                    <td class="message-id">MSG-84286</td>
-
-                    <td>
-                        <div class="queue-recipient">
-                            cameron.ford@example.com
-                        </div>
-                        <div class="queue-subject">
-                            Workspace invitation
-                        </div>
-                    </td>
-
-                    <td>
-                        <span class="badge delivered">
-                            ● Delivered
-                        </span>
-                    </td>
-
-                    <td>250 Accepted</td>
-
-                    <td class="time">
-                        Dec 28, 09:37:44
-                    </td>
-
-                    <td>
-                        <button type="button"
-                                class="queue-action-btn"
-                                aria-label="View message MSG-84286">
-                            ···
-                        </button>
-                    </td>
-                </tr>
-
-                <!-- Bounced -->
-                <tr data-status="Bounced" data-date="2026-12-28">
-                    <td class="message-id">MSG-84285</td>
-
-                    <td>
-                        <div class="queue-recipient">
-                            accounts@example.com
-                        </div>
-                        <div class="queue-subject">
-                            Statement available
-                        </div>
-                    </td>
-
-                    <td>
-                        <span class="badge bounced">
-                            ● Bounced
-                        </span>
-                    </td>
-
-                    <td>552 Mailbox full</td>
-
-                    <td class="time">
-                        Dec 28, 09:37:10
-                    </td>
-
-                    <td>
-                        <button type="button"
-                                class="queue-action-btn"
-                                aria-label="View message MSG-84285">
-                            ···
-                        </button>
-                    </td>
-                </tr>
-
-                <!-- Delivered -->
-                <tr data-status="Delivered" data-date="2026-12-28">
-                    <td class="message-id">MSG-84284</td>
-
-                    <td>
-                        <div class="queue-recipient">
-                            jules.owen@example.com
-                        </div>
-                        <div class="queue-subject">
-                            Order confirmation
-                        </div>
-                    </td>
-
-                    <td>
-                        <span class="badge delivered">
-                            ● Delivered
-                        </span>
-                    </td>
-
-                    <td>250 Accepted</td>
-
-                    <td class="time">
-                        Dec 28, 09:36:51
-                    </td>
-
-                    <td>
-                        <button type="button"
-                                class="queue-action-btn"
-                                aria-label="View message MSG-84284">
-                            ···
-                        </button>
-                    </td>
                 </tr> *@
 
             </tbody>
@@ -452,7 +207,7 @@
 
     </div>
 
-
+    @*
     <!-- Pagination -->
     <div class="queue-table-footer">
 
@@ -485,10 +240,10 @@
         </div>
 
     </div>
-
+    *@
 </section>
 
-
+@*
 <!-- ========================================
      INFORMATION BAR
 ======================================== -->
@@ -499,6 +254,7 @@
     Message bodies are not stored in the delivery log.
 
 </div>
+*@
 
 @* 
 @section Scripts {
@@ -684,12 +440,11 @@ document.addEventListener("DOMContentLoaded", function () {
 } *@
 
 <script>
+    // ==========================================
+    // DATATABLE INITIALIZATION
+    // ========================================== 
     $(document).ready(function () {
-
         var table = $('#emailLogTable').DataTable({
-            // columnDefs: [
-            //     { orderable: false, targets: 0 } disables sort on first column
-            // ],
             processing: true,
             serverSide: true,
 
@@ -698,35 +453,22 @@ document.addEventListener("DOMContentLoaded", function () {
                 // url: '/email/log',
                 type: "POST",
                 contentType: 'application/json',
+
                 data: function (d) {
-                    /*
-                    draw = d.draw;
-                    start = d.start;
-                    length = d.length;
-                    d.Search = $('#logSearch').val();
-
-                    //Sorting values
-                    const order = d.order?.[0];
-                    if (order) {
-                        const colIndex = order.column;
-                        d.SortColumn = d.columns[colIndex].data;
-                        d.SortDir = order.dir;
-                    } else {
-                        d.SortColumn = '';
-                        d.SortDir = '';
-                    }*/
-
-                    // return JSON.stringify(d);
-
+                    d.searchValue = $('#logSearch').val();
+                    d.dateFilter = $('#logDateFilter').val();
 
                     return JSON.stringify(d);
                 },
+
                 beforeSend: function () {
                     // showSpinner();
                 },
+
                 complete: function () {
                     // fadeSpinner();
                 },
+
                 error: function (xhr) {
                     console.error('AJAX error', xhr);
                     // fadeSpinner();
@@ -734,10 +476,12 @@ document.addEventListener("DOMContentLoaded", function () {
             },
             columns: [
                 { data: 'guid' },
-                { data: 'toEmail' },
-                { data: 'subject' },
+                { data: 'emailAddress' },
+                { data: 'refNo' },
                 { data: 'status' },
+                { data: 'errorCode' },
                 { data: 'errorDescription' },
+                { data: 'emailSubject' },
                 { data: 'sentDateTime' },
             ],
             paging: true,
@@ -748,239 +492,19 @@ document.addEventListener("DOMContentLoaded", function () {
             pageLength: 10,
         });
 
-        /*
-        var table = $('#emailLogTable').DataTable({
-            columnDefs: [
-                { orderable: false, targets: 0 } // disables sort on first column
-            ],
-            processing: true,
-            serverSide: true,
-            ajax: {
-                url: '@Url.Action("LogSearch", "Email")',
-                type: "POST",
-                data: function (d) {
-                    draw = d.draw;
-                    start = d.start;
-                    length = d.length;
-                    d.Search = $('#logSearch').val();
-                    d.Status = $('#logStatusFilter').val();
-                    d.Consent = $('#logDateFilter').val();
-
-                    const now = new Date();
-                    let fromDate = '';
-                    let toDate = '';
-
-                    const selectedFilter = $('input[name="dateFilter"]:checked').val();
-
-                    // Malaysia offset: +8 hours (in milliseconds)
-                    const toMalaysiaTime = (date) => new Date(date.getTime() + (8 * 60 * 60 * 1000));
-
-                    if (selectedFilter === 'lasthour') {
-                        fromDate = toMalaysiaTime(new Date(now.getTime() - (60 * 60 * 1000)));
-                        toDate = toMalaysiaTime(now);
-                    } else if (selectedFilter === 'last24') {
-                        fromDate = toMalaysiaTime(new Date(now.getTime() - (24 * 60 * 60 * 1000)));
-                        toDate = toMalaysiaTime(now);
-                    } else if (selectedFilter === 'last7days') {
-                        fromDate = toMalaysiaTime(new Date(now.getTime() - (7 * 24 * 60 * 60 * 1000)));
-                        toDate = toMalaysiaTime(now);
-                    } else if (selectedFilter === 'custom') {
-                        fromDate = $('#fromDate').val();
-                        toDate = $('#toDate').val();
-                    }
-
-                    // Format to yyyy-MM-ddTHH:mm:ss (without milliseconds)
-                    const formatDate = (dateObj) => {
-                        if (typeof dateObj === 'string') return dateObj;
-                        return dateObj.toISOString().split('.')[0]; // "YYYY-MM-DDTHH:mm:ss"
-                    };
-
-                    d.FromDate = fromDate ? formatDate(fromDate) : '';
-                    d.ToDate = toDate ? formatDate(toDate) : '';
-
-                    // Sorting values
-                    const order = d.order?.[0];
-                    if (order) {
-                        const colIndex = order.column;
-                        d.SortColumn = d.columns[colIndex].data;
-                        d.SortDir = order.dir;
-                    } else {
-                        d.SortColumn = '';
-                        d.SortDir = '';
-                    }
-                },
-                beforeSend: function () {
-                    showSpinner();
-                },
-                complete: function () {
-                    fadeSpinner();
-                },
-                error: function (xhr) {
-                    console.error('AJAX error', xhr);
-                    fadeSpinner();
-                },
-            },
-            columns: [
-                //{ data: null, render: function (data, type, row, meta) { return meta.row + 1; } },
-                { data: 'index' },
-                { data: 'id', visible: false },
-                { data: 'fullName' },
-                { data: 'nricNumber' },
-                { data: 'passportNumber' },
-                { data: 'businessRegisterNumber' },
-                { data: 'tinNumber', visible: false },
-                { data: 'salesServiceTax', visible: false },
-                { data: 'tourismTaxNumber', visible: false },
-                { data: 'consent', visible: false },
-                { data: 'einvoiceEmail', visible: false },
-                { data: 'msicCode', visible: false },
-                { data: 'contactNumber', visible: false },
-                { data: 'ack' },
-                { data: 'creationDate' }
-            ],
-            paging: true,
-            searching: false,
-            info: true,
-            lengthChange: true,
-            lengthMenu: [[5, 10, 25, 50, 1000000], [5, 10, 25, 50, "All"]],
-            pageLength: 10,
-            //dom: '<"d-flex justify-content-between align-items-center mb-3"lBf>rt<"d-flex justify-content-between align-items-center mt-3"ip>',
-            dom: '<"d-flex justify-content-between align-items-center mb-3"lBf>rt',
-            buttons: [
-                {
-                    extend: 'copy',
-                    className: 'btn btn-sm btn-outline-dark',
-                    text: 'Copy'
-                },
-                {
-                    extend: 'csv',
-                    className: 'btn btn-sm btn-outline-dark',
-                    text: 'CSV'
-                },
-                {
-                    extend: 'excel',
-                    className: 'btn btn-sm btn-outline-dark',
-                    text: 'Excel'
-                },
-                {
-                    extend: 'pdf',
-                    className: 'btn btn-sm btn-outline-dark',
-                    text: 'PDF'
-                },
-                {
-                    extend: 'print',
-                    className: 'btn btn-sm btn-outline-dark',
-                    text: 'Print'
-                }
-            ],
-            initComplete: function () {
-                table.buttons().container().appendTo('#exportButtons');
-            },
-            drawCallback: function (settings) {
-                const total = settings.json ? settings.json.recordsFiltered : 0;
-                $('#recordCount').text(`Total Records: ${total}`);
-            }
+        // ==========================================
+        // SEARCH FILTER
+        // ==========================================
+        $('#logSearch').on('keyup', function () {
+            table.ajax.reload();
         });
 
-        $('input[name="dateFilter"]').on('change', function () {
-            if ($(this).val() === 'custom') {
-                $('#customDateRange').slideDown();
-            } else {
-                $('#customDateRange').slideUp();
-            }
-
-            $('#emailLogTable').DataTable().ajax.reload();
+        // ==========================================
+        // DATE FILTER
+        // ==========================================
+        $('#logDateFilter').on('change', function () {
+            table.ajax.reload();
         });
-
-        /*
-        // Live filter on input
-        $('#consent, #ack').on('input change', function () {
-            $('#emailLogTable').DataTable().ajax.reload();
-        });
-
-        let typingTimer;
-        const delay = 300; // ms delay after typing
-        $('#fullname, #nric').on('input', function () {
-            clearTimeout(typingTimer);
-            typingTimer = setTimeout(function () {
-                $('#recordsTable').DataTable().ajax.reload();
-            }, delay);
-        });
-
-        function validateDateRange() {
-            const fromDate = $('#fromDate').val();
-            const toDate = $('#toDate').val();
-
-            if (fromDate && toDate) {
-                const from = new Date(fromDate);
-                const to = new Date(toDate);
-
-                if (from > to) {
-                    $('#dateError').text('From Date cannot be after To Date.').show();
-                    return false;
-                }
-            }
-
-            $('#dateError').hide(); // Clear error if valid
-            return true;
-        }
-
-        $('#fromDate, #toDate').on('change', function () {
-            if (validateDateRange()) {
-                $('#recordsTable').DataTable().ajax.reload(); // Reload DataTable only if valid
-            }
-        });
-
-        $('.column-toggle').on('change', function () {
-            var column = $('#recordsTable').DataTable().column($(this).data('column'));
-            column.visible($(this).is(':checked'));
-        });
-
-        $("#advanceToggle").click(function () {
-            $("#advancedSettings").slideToggle(200);
-            $("#toggleIcon").toggleClass("fa-chevron-down fa-chevron-up");
-        });
-
-        //START << Datatable Custom Pagination >>
-        function updatePageInfo() {
-            if (!table || !table.page || !table.page.info) return;
-
-            var info = table.page.info();
-            if (!info || info.pages === 0) {
-                $('#pageInfo').text('Page 0 of 0');
-                $('#firstPage, #prevPage, #nextPage, #lastPage').prop('disabled', true);
-                return;
-            }
-
-            $('#firstPage, #prevPage').prop('disabled', info.page === 0);
-            $('#nextPage, #lastPage').prop('disabled', info.page === info.pages - 1);
-
-            $('#pageInfo').text('Page ' + (info.page + 1) + ' of ' + info.pages);
-        }
-
-        $('#firstPage').on('click', function () {
-            table.page('first').draw('page');
-            updatePageInfo();
-        });
-        $('#prevPage').on('click', function () {
-            table.page('previous').draw('page');
-            updatePageInfo();
-        });
-        $('#nextPage').on('click', function () {
-            table.page('next').draw('page');
-            updatePageInfo();
-        });
-        $('#lastPage').on('click', function () {
-            table.page('last').draw('page');
-            updatePageInfo();
-        });
-        table.on('draw', function () {
-            updatePageInfo();
-        });
-        updatePageInfo();
-        //END
-
-        */
 
     })
 </script>

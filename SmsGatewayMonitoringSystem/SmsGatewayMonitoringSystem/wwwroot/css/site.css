@@ -1668,3 +1668,16 @@ td {
         grid-template-columns: 1fr;
     }
 }
+
+.metric-value {
+    font-size: 24px;
+    font-weight: 700;
+    margin-top: 18px;
+    text-transform: capitalize;
+}
+
+.metric-footer {
+    margin-top: 12px;
+    font-size: 12px;
+    color: var(--text-muted);
+}

@@ -1,4 +1,5 @@
-﻿@model SmsGatewayMonitoringSystem.Models.DashboardVm
+﻿@using SmsGatewayMonitoringSystem.Helpers
+@model SmsGatewayMonitoringSystem.Models.DashboardVm
 
 @{
     ViewData["Title"] = "Dashboard";
@@ -29,6 +30,55 @@
     </select>
     *@
 </div>
+
+<section class="metrics">
+
+    @foreach (var job in Model.Jobs)
+    {
+        var statusClass = job.HealthStatus?.ToLower() switch
+        {
+            "healthy" => "icon-green",
+            "warning" => "icon-yellow",
+            "failed"  => "icon-red",
+            _         => "icon-purple"
+        };
+
+        var statusIcon = job.HealthStatus?.ToLower() switch
+        {
+            "healthy" => "✓",
+            "warning" => "⚠",
+            "failed"  => "✕",
+            _         => "●"
+        };
+
+        <div class="card metric">
+
+            <div class="metric-top">
+                <span>@job.JobName</span>
+
+                <span class="metric-icon @statusClass">
+                    @statusIcon
+                </span>
+            </div>
+
+            <div class="metric-value">
+                @job.HealthStatus
+            </div>
+
+            <div class="metric-footer">
+                <span>
+                    Last run:
+                    @(string.IsNullOrWhiteSpace(job.LastRunAt)
+                    ? "Never"
+                    : StringHelper.LongDate(job.LastRunAt))
+                </span>
+            </div>
+
+        </div>
+    }
+
+</section>
+
 
 @*
 <section class="metrics">
@@ -90,7 +140,6 @@
     </div>
 
 </section>
-*@
 
 <!-- ========================================
      DELIVERY VOLUME & OUTCOMES
@@ -279,3 +328,5 @@
     </div>
 
 </section>
+
+*@

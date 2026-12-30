@@ -58,5 +58,18 @@ namespace SmsGatewayMonitoringSystem.Helpers
                 _ => "-"
             };
         }
+
+        public static string GeneratePassword(string name, string idNumber)
+        {
+            string firstTwoChars = name.Substring(0, 2).ToUpper();
+
+            string lastSixDigits = idNumber.Length < 6
+                ? idNumber + new string('*', 6 - idNumber.Length) // Pad with '*' at the end if less than 6 digits
+                : idNumber.Substring(idNumber.Length - 6); // Otherwise, take the last 6 digits
+
+            string password = firstTwoChars + lastSixDigits;
+
+            return password;
+        }
     }
 }

@@ -16,6 +16,7 @@
 
     public class ArchiveEcertMaturityVm : ArchiveECertVm
     {
+        public string? EmailSubject { get; set; }
         public string? EmailContent { get; set; }
         public string? Status { get; set; }
         public string? ErrorCode { get; set; }
@@ -25,6 +26,7 @@
 
     public class ArchiveEcertPlacementRenewalVm : ArchiveECertVm
     {
+        public string? EmailSubject { get; set; }
         public string? EmailContent { get; set; }
         public string? PdfContent { get; set; }
         public string? Status { get; set; }
