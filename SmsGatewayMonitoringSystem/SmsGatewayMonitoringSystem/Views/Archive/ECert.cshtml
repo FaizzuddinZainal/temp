@@ -1,0 +1,158 @@
+﻿@{
+    ViewData["Title"] = "E-Cert";
+}
+
+<div class="page-heading">
+
+    <div>
+        <div class="eyebrow">
+            01 / E-CERT
+        </div>
+
+        <h1>E-Cert</h1>
+
+        <p class="subtitle">
+            Track email delivery, queue health,
+            and failures in one place.
+        </p>
+    </div>
+
+</div>
+
+<!-- ========================================
+     ECERT
+======================================== -->
+<section class="card queue-table-card">
+
+    <!-- Header -->
+    <div class="queue-table-header">
+
+        <h2 class="card-title">
+            Delivery events
+        </h2>
+
+        <p class="card-subtitle">
+            Individual delivery outcomes, newest first.
+        </p>
+
+    </div>
+
+
+    <!-- Search and Filters -->
+    <div class="queue-toolbar">
+
+        <div class="queue-search-wrapper">
+
+            <span class="queue-search-icon">⌕</span>
+
+            <input type="text"
+                   id="logSearch"
+                   class="queue-search"
+                   placeholder="Search recipient, subject, or message ID"
+                   autocomplete="off" />
+
+        </div>
+
+        <div class="queue-filters">
+
+            <!-- Status Filter -->
+            <select id="logStatusFilter"
+                    class="queue-filter-select">
+
+                <option value="">All statuses</option>
+                <option value="Delivered">Delivered</option>
+                <option value="Bounced">Bounced</option>
+                <option value="Failed">Failed</option>
+
+            </select>
+
+            <!-- Date Filter -->
+            <select id="logDateFilter"
+                    class="queue-filter-select">
+
+                <option value="all">Dec 22–28</option>
+                <option value="today">Today</option>
+                <option value="7">Last 7 days</option>
+                <option value="30">Last 30 days</option>
+
+            </select>
+
+        </div>
+
+    </div>
+
+
+    <!-- ECert Table -->
+    <div class="table-wrap">
+
+        <table class="queue-table" id="eCertTable">
+
+            <thead>
+                <tr>
+                    <th>GUID</th>
+                    <th>EMAIL ADDRESS</th>
+                    <th>EMAIL TYPE<TYPE></TYPE></th>
+                    <th>MATURITY DATE</th>
+                    <th>ACCOUNT NUMBER</th>
+                    <th>PRODUCT CATEGORY</th>
+                    <th>BATCH FILE</th>
+                    <th>REFERENCE NO</th>
+                    <th>EXTRACTION DATE</th>
+                </tr>
+            </thead>
+
+            <tbody>
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+<script>
+    $(document).ready(function () {
+
+        var table = $('#eCertTable').DataTable({
+            processing: true,
+            serverSide: true,
+
+            ajax: {
+                url: '@Url.Action("ECert", "Archive")',
+                type: "POST",
+                contentType: 'application/json',
+                data: function (d) {
+                    return JSON.stringify(d);
+                },
+                beforeSend: function () {
+                    // showSpinner();
+                },
+                complete: function () {
+                    // fadeSpinner();
+                },
+                error: function (xhr) {
+                    console.error('AJAX error', xhr);
+                    // fadeSpinner();
+                }
+            },
+            columns: [
+                { data: 'guid' },
+                { data: 'emailAddress' },
+                { data: 'emailType' },
+                { data: 'maturityDate' },
+                { data: 'accountNumber' },
+                { data: 'productCategory' },
+                { data: 'batchFile' },
+                { data: 'refNo' },
+                { data: 'extractionDateTime' },
+            ],
+            paging: true,
+            searching: false,
+            info: true,
+            lengthChange: true,
+            lengthMenu: [[5, 10, 25, 50, 1000000], [5, 10, 25, 50, "All"]],
+            pageLength: 10,
+        });
+
+        });
+</script>

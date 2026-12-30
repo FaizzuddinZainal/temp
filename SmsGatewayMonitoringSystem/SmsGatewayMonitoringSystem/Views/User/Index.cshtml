@@ -1,0 +1,415 @@
+﻿@model IEnumerable<SmsGatewayMonitoringSystem.Models.UserVm>
+
+@{
+    ViewData["Title"] = "User maintenance";
+}
+
+<!-- PAGE HEADER -->
+<div class="page-heading queue-page-heading">
+    <div>
+        <div class="eyebrow">04 / ADMINISTRATION</div>
+        <h1>User maintenance</h1>
+        <p class="subtitle">
+            Manage who can access the portal and what they can do.
+        </p>
+    </div>
+
+    <button type="button" class="invite-user-btn" id="inviteUserBtn">
+        <span>＋</span> Invite user
+    </button>
+</div>
+
+<!-- USER METRICS -->
+<section class="queue-metrics">
+
+    <div class="card queue-metric-card">
+        <div class="queue-metric-label">
+            <span class="dot green"></span>Active users
+        </div>
+        <div class="queue-metric-value">6</div>
+        <div class="queue-metric-description">
+            Can access this workspace
+        </div>
+    </div>
+
+    <div class="card queue-metric-card">
+        <div class="queue-metric-label">
+            <span class="dot yellow"></span>Pending invites
+        </div>
+        <div class="queue-metric-value">1</div>
+        <div class="queue-metric-description">
+            Awaiting acceptance
+        </div>
+    </div>
+
+    <div class="card queue-metric-card">
+        <div class="queue-metric-label">
+            <span class="dot red"></span>Suspended users
+        </div>
+        <div class="queue-metric-value">1</div>
+        <div class="queue-metric-description">
+            Workspace access disabled
+        </div>
+    </div>
+
+</section>
+
+<!-- WORKSPACE USERS -->
+<section class="card queue-table-card">
+
+    <div class="queue-table-header">
+        <h2 class="card-title">Workspace users</h2>
+        <p class="card-subtitle">
+            Manage team members, roles, and invitations.
+        </p>
+    </div>
+
+    <!-- SEARCH & FILTERS -->
+    <div class="queue-toolbar">
+
+        <div class="queue-search-wrapper">
+            <span class="queue-search-icon">⌕</span>
+
+            <input type="text"
+                   id="userSearch"
+                   class="queue-search"
+                   placeholder="Search name or email"
+                   autocomplete="off" />
+        </div>
+
+        <div class="queue-filters">
+
+            <select id="roleFilter" class="queue-filter-select">
+                <option value="">All roles</option>
+                <option value="Administrator">Administrator</option>
+                <option value="Operator">Operator</option>
+                <option value="Viewer">Viewer</option>
+            </select>
+
+            <select id="userStatusFilter" class="queue-filter-select">
+                <option value="">All statuses</option>
+                <option value="Active">Active</option>
+                <option value="Invited">Invited</option>
+                <option value="Suspended">Suspended</option>
+            </select>
+
+        </div>
+    </div>
+
+    <!-- USER TABLE -->
+    <div class="table-wrap">
+        <table class="queue-table user-table" id="userTable">
+
+            <thead>
+                <tr>
+                    <th>NAME / EMAIL</th>
+                    <th>ROLE</th>
+                    <th>STATUS</th>
+                    <th>LAST ACTIVE (UTC)</th>
+                    <th></th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr data-role="Administrator" data-status="Active">
+                    <td>
+                        <div class="queue-recipient">Morgan Lee</div>
+                        <div class="queue-subject">morgan.lee@example.com</div>
+                    </td>
+                    <td>Administrator</td>
+                    <td><span class="badge delivered">● Active</span></td>
+                    <td class="time">Dec 29, 01:42</td>
+                    <td><button type="button" class="queue-action-btn" aria-label="Actions for Morgan Lee">···</button></td>
+                </tr>
+
+                <tr data-role="Operator" data-status="Active">
+                    <td>
+                        <div class="queue-recipient">Maya Chen</div>
+                        <div class="queue-subject">maya.chen@example.com</div>
+                    </td>
+                    <td>Operator</td>
+                    <td><span class="badge delivered">● Active</span></td>
+                    <td class="time">Dec 29, 00:56</td>
+                    <td><button type="button" class="queue-action-btn" aria-label="Actions for Maya Chen">···</button></td>
+                </tr>
+
+                <tr data-role="Operator" data-status="Active">
+                    <td>
+                        <div class="queue-recipient">Riley Park</div>
+                        <div class="queue-subject">riley.park@example.com</div>
+                    </td>
+                    <td>Operator</td>
+                    <td><span class="badge delivered">● Active</span></td>
+                    <td class="time">Dec 28, 17:03</td>
+                    <td><button type="button" class="queue-action-btn" aria-label="Actions for Riley Park">···</button></td>
+                </tr>
+
+                <tr data-role="Viewer" data-status="Active">
+                    <td>
+                        <div class="queue-recipient">Aisha Rao</div>
+                        <div class="queue-subject">aisha.rao@example.com</div>
+                    </td>
+                    <td>Viewer</td>
+                    <td><span class="badge delivered">● Active</span></td>
+                    <td class="time">Dec 28, 15:21</td>
+                    <td><button type="button" class="queue-action-btn" aria-label="Actions for Aisha Rao">···</button></td>
+                </tr>
+
+                <tr data-role="Viewer" data-status="Invited">
+                    <td>
+                        <div class="queue-recipient">Liam Ortiz</div>
+                        <div class="queue-subject">liam.ortiz@example.com</div>
+                    </td>
+                    <td>Viewer</td>
+                    <td><span class="badge pending">● Invited</span></td>
+                    <td class="time">—</td>
+                    <td><button type="button" class="queue-action-btn" aria-label="Actions for Liam Ortiz">···</button></td>
+                </tr>
+
+                <tr data-role="Operator" data-status="Active">
+                    <td>
+                        <div class="queue-recipient">Avery Kim</div>
+                        <div class="queue-subject">avery.kim@example.com</div>
+                    </td>
+                    <td>Operator</td>
+                    <td><span class="badge delivered">● Active</span></td>
+                    <td class="time">Dec 28, 12:10</td>
+                    <td><button type="button" class="queue-action-btn" aria-label="Actions for Avery Kim">···</button></td>
+                </tr>
+
+                <tr data-role="Administrator" data-status="Active">
+                    <td>
+                        <div class="queue-recipient">Noor Ali</div>
+                        <div class="queue-subject">noor.ali@example.com</div>
+                    </td>
+                    <td>Administrator</td>
+                    <td><span class="badge delivered">● Active</span></td>
+                    <td class="time">Dec 28, 10:46</td>
+                    <td><button type="button" class="queue-action-btn" aria-label="Actions for Noor Ali">···</button></td>
+                </tr>
+
+                <tr data-role="Viewer" data-status="Suspended">
+                    <td>
+                        <div class="queue-recipient">Elena Mora</div>
+                        <div class="queue-subject">elena.mora@example.com</div>
+                    </td>
+                    <td>Viewer</td>
+                    <td><span class="badge failed">● Suspended</span></td>
+                    <td class="time">Dec 20, 11:35</td>
+                    <td><button type="button" class="queue-action-btn" aria-label="Actions for Elena Mora">···</button></td>
+                </tr>
+
+            </tbody>
+        </table>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="queue-table-footer">
+        <div class="queue-pagination-info" id="userPaginationInfo">
+            Showing 1-8 of 8 users
+        </div>
+
+        <div class="queue-pagination-info" id="userPageInfo">
+            Page 1 of 1
+        </div>
+    </div>
+
+</section>
+
+<!-- INFO BAR -->
+<div class="queue-info-bar">
+    <span>⬡</span>
+    Only administrators can invite users, change roles, or suspend access.
+</div>
+
+
+<!-- INVITE USER MODAL -->
+<div class="user-modal-overlay" id="inviteModal" hidden>
+
+    <div class="user-modal" role="dialog"
+         aria-modal="true"
+         aria-labelledby="inviteModalTitle">
+
+        <div class="user-modal-header">
+            <h2 id="inviteModalTitle">Invite user</h2>
+            <button type="button" class="user-modal-close" id="closeInviteModal"
+                    aria-label="Close">×</button>
+        </div>
+
+        <form id="inviteUserForm">
+
+            <div class="user-form-group">
+                <label for="inviteName">Full name</label>
+                <input type="text" id="inviteName" required
+                       placeholder="Enter full name" />
+            </div>
+
+            <div class="user-form-group">
+                <label for="inviteEmail">Email address</label>
+                <input type="email" id="inviteEmail" required
+                       placeholder="name@example.com" />
+            </div>
+
+            <div class="user-form-group">
+                <label for="inviteRole">Role</label>
+                <select id="inviteRole" required>
+                    <option value="Viewer">Viewer</option>
+                    <option value="Operator">Operator</option>
+                    <option value="Administrator">Administrator</option>
+                </select>
+            </div>
+
+            <div class="user-modal-footer">
+                <button type="button" class="queue-refresh-btn" id="cancelInvite">
+                    Cancel
+                </button>
+                <button type="submit" class="invite-user-btn">
+                    Send invitation
+                </button>
+            </div>
+
+        </form>
+
+    </div>
+</div>
+
+
+@section Scripts {
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const searchInput = document.getElementById("userSearch");
+    const roleFilter = document.getElementById("roleFilter");
+    const statusFilter = document.getElementById("userStatusFilter");
+    const tbody = document.querySelector("#userTable tbody");
+
+    const paginationInfo = document.getElementById("userPaginationInfo");
+
+    function filterUsers() {
+        const search = searchInput.value.toLowerCase().trim();
+        const role = roleFilter.value;
+        const status = statusFilter.value;
+
+        const rows = Array.from(tbody.querySelectorAll("tr"));
+        let visible = 0;
+
+        rows.forEach(row => {
+            const text = row.textContent.toLowerCase();
+            const matches =
+                text.includes(search) &&
+                (!role || row.dataset.role === role) &&
+                (!status || row.dataset.status === status);
+
+            row.style.display = matches ? "" : "none";
+            if (matches) visible++;
+        });
+
+        paginationInfo.textContent =
+            `Showing ${visible ? 1 : 0}-${visible} of ${visible} users`;
+    }
+
+    searchInput.addEventListener("input", filterUsers);
+    roleFilter.addEventListener("change", filterUsers);
+    statusFilter.addEventListener("change", filterUsers);
+
+    // Modal
+    const modal = document.getElementById("inviteModal");
+    const inviteButton = document.getElementById("inviteUserBtn");
+    const closeButton = document.getElementById("closeInviteModal");
+    const cancelButton = document.getElementById("cancelInvite");
+    const form = document.getElementById("inviteUserForm");
+
+    function openModal() {
+        modal.hidden = false;
+        document.getElementById("inviteName").focus();
+    }
+
+    function closeModal() {
+        modal.hidden = true;
+        inviteButton.focus();
+    }
+
+    inviteButton.addEventListener("click", openModal);
+    closeButton.addEventListener("click", closeModal);
+    cancelButton.addEventListener("click", closeModal);
+
+    modal.addEventListener("click", function (event) {
+        if (event.target === modal) closeModal();
+    });
+
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape" && !modal.hidden) closeModal();
+    });
+
+    form.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        const name = document.getElementById("inviteName").value.trim();
+        const email = document.getElementById("inviteEmail").value.trim();
+        const role = document.getElementById("inviteRole").value;
+
+        if (!name || !email) return;
+
+        const row = document.createElement("tr");
+        row.dataset.role = role;
+        row.dataset.status = "Invited";
+
+        const nameCell = document.createElement("td");
+        const nameDiv = document.createElement("div");
+        nameDiv.className = "queue-recipient";
+        nameDiv.textContent = name;
+
+        const emailDiv = document.createElement("div");
+        emailDiv.className = "queue-subject";
+        emailDiv.textContent = email;
+
+        nameCell.append(nameDiv, emailDiv);
+
+        const roleCell = document.createElement("td");
+        roleCell.textContent = role;
+
+        const statusCell = document.createElement("td");
+        const badge = document.createElement("span");
+        badge.className = "badge pending";
+        badge.textContent = "● Invited";
+        statusCell.appendChild(badge);
+
+        const activeCell = document.createElement("td");
+        activeCell.className = "time";
+        activeCell.textContent = "—";
+
+        const actionCell = document.createElement("td");
+        const actionButton = document.createElement("button");
+        actionButton.type = "button";
+        actionButton.className = "queue-action-btn";
+        actionButton.textContent = "···";
+        actionButton.setAttribute("aria-label", "Actions for " + name);
+        actionCell.appendChild(actionButton);
+
+        row.append(nameCell, roleCell, statusCell, activeCell, actionCell);
+        tbody.appendChild(row);
+
+        form.reset();
+        closeModal();
+        filterUsers();
+
+        alert("Demo invitation added. No email was sent.");
+    });
+
+    // User actions
+    tbody.addEventListener("click", function (event) {
+        const button = event.target.closest(".queue-action-btn");
+        if (!button) return;
+
+        const row = button.closest("tr");
+        const name = row.querySelector(".queue-recipient").textContent.trim();
+        const email = row.querySelector(".queue-subject").textContent.trim();
+
+        alert("User: " + name + "\nEmail: " + email);
+    });
+
+    filterUsers();
+});
+</script>
+}

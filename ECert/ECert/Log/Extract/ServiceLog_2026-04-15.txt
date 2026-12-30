@@ -1,0 +1,72 @@
+2026-04-15 10:22:20 Extract data ran at 15/4/2026 10:22:20 AM
+2026-04-15 10:22:36 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-04-15 10:22:36 Extract data ran at 15/4/2026 10:22:36 AM
+2026-04-15 10:22:36 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-04-15 10:22:40 Extract data ran at 15/4/2026 10:22:40 AM
+2026-04-15 10:22:40 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-04-15 10:22:50 Extract data ran at 15/4/2026 10:22:50 AM
+2026-04-15 10:23:05 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-04-15 10:23:05 Extract data ran at 15/4/2026 10:23:05 AM
+2026-04-15 10:23:05 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-04-15 10:23:10 Extract data ran at 15/4/2026 10:23:10 AM
+2026-04-15 10:23:10 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-04-15 10:23:20 Extract data ran at 15/4/2026 10:23:20 AM
+2026-04-15 10:23:35 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-04-15 10:23:35 Extract data ran at 15/4/2026 10:23:35 AM
+2026-04-15 10:23:35 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-04-15 10:23:40 Extract data ran at 15/4/2026 10:23:40 AM
+2026-04-15 10:23:40 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-04-15 10:23:50 Extract data ran at 15/4/2026 10:23:50 AM
+2026-04-15 10:23:50 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-04-15 10:24:00 Extract data ran at 15/4/2026 10:24:00 AM
+2026-04-15 10:24:15 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-04-15 10:24:15 Extract data ran at 15/4/2026 10:24:15 AM
+2026-04-15 10:24:15 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-04-15 10:24:20 Extract data ran at 15/4/2026 10:24:20 AM
+2026-04-15 10:24:20 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-04-15 10:24:30 Extract data ran at 15/4/2026 10:24:30 AM
+2026-04-15 10:24:45 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-04-15 10:24:45 Extract data ran at 15/4/2026 10:24:45 AM
+2026-04-15 10:24:45 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-04-15 10:24:50 Extract data ran at 15/4/2026 10:24:50 AM
+2026-04-15 10:24:50 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-04-15 10:25:00 Extract data ran at 15/4/2026 10:25:00 AM
+2026-04-15 10:25:15 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-04-15 10:25:15 Extract data ran at 15/4/2026 10:25:15 AM
+2026-04-15 10:25:15 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-04-15 10:25:20 Extract data ran at 15/4/2026 10:25:20 AM
+2026-04-15 10:25:20 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-04-15 10:25:30 Extract data ran at 15/4/2026 10:25:30 AM
+2026-04-15 10:25:45 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-04-15 10:25:45 Extract data ran at 15/4/2026 10:25:45 AM
+2026-04-15 10:25:45 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-04-15 10:25:50 Extract data ran at 15/4/2026 10:25:50 AM
+2026-04-15 10:25:50 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-04-15 10:26:40 Extract data ran at 15/4/2026 10:26:40 AM
+2026-04-15 10:26:40 Send email ran at 15/4/2026 10:26:40 AM
+2026-04-15 10:26:50 Extract data ran at 15/4/2026 10:26:50 AM
+2026-04-15 10:26:50 Send email ran at 15/4/2026 10:26:50 AM
+2026-04-15 10:27:00 Extract data ran at 15/4/2026 10:27:00 AM
+2026-04-15 10:27:00 Send email ran at 15/4/2026 10:27:00 AM
+2026-04-15 10:27:10 Extract data ran at 15/4/2026 10:27:10 AM
+2026-04-15 10:27:10 Send email ran at 15/4/2026 10:27:10 AM
+2026-04-15 10:27:20 Extract data ran at 15/4/2026 10:27:20 AM
+2026-04-15 10:27:20 Send email ran at 15/4/2026 10:27:20 AM
+2026-04-15 10:27:30 Extract data ran at 15/4/2026 10:27:30 AM
+2026-04-15 10:27:30 Send email ran at 15/4/2026 10:27:30 AM
+2026-04-15 10:27:40 Extract data ran at 15/4/2026 10:27:40 AM
+2026-04-15 10:27:40 Send email ran at 15/4/2026 10:27:40 AM
+2026-04-15 10:27:50 Extract data ran at 15/4/2026 10:27:50 AM
+2026-04-15 10:27:50 Send email ran at 15/4/2026 10:27:50 AM
+2026-04-15 10:28:00 Extract data ran at 15/4/2026 10:28:00 AM
+2026-04-15 10:28:00 Send email ran at 15/4/2026 10:28:00 AM
+2026-04-15 10:28:10 Extract data ran at 15/4/2026 10:28:10 AM
+2026-04-15 10:28:10 Send email ran at 15/4/2026 10:28:10 AM
+2026-04-15 10:28:20 Extract data ran at 15/4/2026 10:28:20 AM
+2026-04-15 10:28:20 Send email ran at 15/4/2026 10:28:20 AM
+2026-04-15 10:28:30 Extract data ran at 15/4/2026 10:28:30 AM
+2026-04-15 10:28:30 Send email ran at 15/4/2026 10:28:30 AM
+2026-04-15 10:28:40 Extract data ran at 15/4/2026 10:28:40 AM
+2026-04-15 10:28:40 Send email ran at 15/4/2026 10:28:40 AM
+2026-04-15 10:28:50 Extract data ran at 15/4/2026 10:28:50 AM
+2026-04-15 10:28:50 Send email ran at 15/4/2026 10:28:50 AM

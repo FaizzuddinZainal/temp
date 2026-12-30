@@ -1,0 +1,31 @@
+2026-08-19 15:54:22 Send email ran at 19/8/2026 3:54:22 PM
+2026-08-19 15:54:30 Send email ran at 19/8/2026 3:54:30 PM
+2026-08-19 16:23:33 [aef8a7c0-637c-4abf-968c-222dce6ebc17] Email is not whitelisted: nursyamimi@bankislam.com.my, skipping...
+2026-08-19 16:23:41 [aef8a7c0-637c-4abf-968c-222dce6ebc17] Email is not whitelisted: nursyamimi@bankislam.com.my, skipping...
+2026-08-19 16:23:41 [aef8a7c0-637c-4abf-968c-222dce6ebc17] Email is not whitelisted: nursyamimi@bankislam.com.my, skipping...
+2026-08-19 16:23:41 Placement sent: 0, Renewal sent: 0, Maturity sent: 3
+2026-08-19 16:23:41 Send email ran at 19/8/2026 4:23:41 PM
+2026-08-19 16:34:10 Send email ran at 19/8/2026 4:34:10 PM
+2026-08-19 16:37:50 Send email ran at 19/8/2026 4:37:50 PM
+2026-08-19 16:38:40 Send email ran at 19/8/2026 4:38:40 PM
+2026-08-19 16:38:57 Send email ran at 19/8/2026 4:38:57 PM
+2026-08-19 16:43:41 Send email ran at 19/8/2026 4:43:41 PM
+2026-08-19 16:44:51 Send email ran at 19/8/2026 4:44:51 PM
+2026-08-19 16:46:20 Send email ran at 19/8/2026 4:46:20 PM
+2026-08-19 16:47:21 Send email ran at 19/8/2026 4:47:21 PM
+2026-08-19 16:51:10 Send email ran at 19/8/2026 4:51:10 PM
+2026-08-19 16:52:51 Send email ran at 19/8/2026 4:52:51 PM
+2026-08-19 16:53:21 [aef8a7c0-637c-4abf-968c-222dce6ebc17] Email is not whitelisted: nursyamimi@bankislam.com.my, skipping...
+2026-08-19 16:53:21 Placement sent: 0, Renewal sent: 0, Maturity sent: 1
+2026-08-19 16:53:21 Send email ran at 19/8/2026 4:53:21 PM
+2026-08-19 16:53:30 Send email ran at 19/8/2026 4:53:30 PM
+2026-08-19 16:53:40 Send email ran at 19/8/2026 4:53:40 PM
+2026-08-19 16:53:50 Send email ran at 19/8/2026 4:53:50 PM
+2026-08-19 17:03:21 Send email ran at 19/8/2026 5:03:21 PM
+2026-08-19 17:06:11 Send email ran at 19/8/2026 5:06:11 PM
+2026-08-19 17:06:11 [aef8a7c0-637c-4abf-968c-222dce6ebc17] Email is not whitelisted: nursyamimi@bankislam.com.my, skipping...
+2026-08-19 17:06:11 Placement sent: 0, Renewal sent: 0, Maturity sent: 1
+2026-08-19 17:06:20 Send email ran at 19/8/2026 5:06:20 PM
+2026-08-19 17:06:30 Send email ran at 19/8/2026 5:06:30 PM
+2026-08-19 17:06:40 Send email ran at 19/8/2026 5:06:40 PM
+2026-08-19 17:06:50 Send email ran at 19/8/2026 5:06:50 PM

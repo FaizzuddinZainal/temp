@@ -1,0 +1,275 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "ECert",
+    "version": "1.0"
+  },
+  "paths": {
+    "/ecert/send": {
+      "post": {
+        "tags": [
+          "Ecert"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ECertSendRequest"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ECertSendRequest"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ECertSendRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/ecert/pdf": {
+      "post": {
+        "tags": [
+          "Ecert"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ECertRequest"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ECertRequest"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ECertRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "ECertRequest": {
+        "type": "object",
+        "properties": {
+          "emailType": {
+            "type": "string",
+            "nullable": true
+          },
+          "placementDate": {
+            "type": "string",
+            "nullable": true
+          },
+          "renewalDate": {
+            "type": "string",
+            "nullable": true
+          },
+          "certificateNumber": {
+            "type": "string",
+            "nullable": true
+          },
+          "customerName1Primary": {
+            "type": "string",
+            "nullable": true
+          },
+          "customerName2Joint": {
+            "type": "string",
+            "nullable": true
+          },
+          "customerName3Joint": {
+            "type": "string",
+            "nullable": true
+          },
+          "customerName4Joint": {
+            "type": "string",
+            "nullable": true
+          },
+          "productCategory": {
+            "type": "string",
+            "nullable": true
+          },
+          "accountNumber": {
+            "type": "string",
+            "nullable": true
+          },
+          "accountGroup": {
+            "type": "string",
+            "nullable": true
+          },
+          "principalAmount": {
+            "type": "string",
+            "nullable": true
+          },
+          "tenure": {
+            "type": "string",
+            "nullable": true
+          },
+          "maturityDate": {
+            "type": "string",
+            "nullable": true
+          },
+          "creditToAccount": {
+            "type": "string",
+            "nullable": true
+          },
+          "profitDisposition": {
+            "type": "string",
+            "nullable": true
+          },
+          "profitAmount": {
+            "type": "string",
+            "nullable": true
+          },
+          "profitRate": {
+            "type": "string",
+            "nullable": true
+          },
+          "shortName": {
+            "type": "string",
+            "nullable": true
+          },
+          "idNumber": {
+            "type": "string",
+            "nullable": true
+          },
+          "extractDate": {
+            "type": "string",
+            "nullable": true
+          },
+          "extractTime": {
+            "type": "string",
+            "nullable": true
+          },
+          "userId": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ECertSendRequest": {
+        "type": "object",
+        "properties": {
+          "emailType": {
+            "type": "string",
+            "nullable": true
+          },
+          "placementDate": {
+            "type": "string",
+            "nullable": true
+          },
+          "renewalDate": {
+            "type": "string",
+            "nullable": true
+          },
+          "certificateNumber": {
+            "type": "string",
+            "nullable": true
+          },
+          "customerName1Primary": {
+            "type": "string",
+            "nullable": true
+          },
+          "customerName2Joint": {
+            "type": "string",
+            "nullable": true
+          },
+          "customerName3Joint": {
+            "type": "string",
+            "nullable": true
+          },
+          "customerName4Joint": {
+            "type": "string",
+            "nullable": true
+          },
+          "productCategory": {
+            "type": "string",
+            "nullable": true
+          },
+          "accountNumber": {
+            "type": "string",
+            "nullable": true
+          },
+          "accountGroup": {
+            "type": "string",
+            "nullable": true
+          },
+          "principalAmount": {
+            "type": "string",
+            "nullable": true
+          },
+          "tenure": {
+            "type": "string",
+            "nullable": true
+          },
+          "maturityDate": {
+            "type": "string",
+            "nullable": true
+          },
+          "creditToAccount": {
+            "type": "string",
+            "nullable": true
+          },
+          "profitDisposition": {
+            "type": "string",
+            "nullable": true
+          },
+          "profitAmount": {
+            "type": "string",
+            "nullable": true
+          },
+          "profitRate": {
+            "type": "string",
+            "nullable": true
+          },
+          "shortName": {
+            "type": "string",
+            "nullable": true
+          },
+          "idNumber": {
+            "type": "string",
+            "nullable": true
+          },
+          "extractDate": {
+            "type": "string",
+            "nullable": true
+          },
+          "extractTime": {
+            "type": "string",
+            "nullable": true
+          },
+          "userId": {
+            "type": "string",
+            "nullable": true
+          },
+          "emailAddress": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

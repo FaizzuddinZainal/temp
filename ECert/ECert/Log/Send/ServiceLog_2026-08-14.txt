@@ -1,0 +1,186 @@
+2026-08-14 11:27:10 Send email ran at 14/8/2026 11:27:10 AM
+2026-08-14 11:27:10 Send email ran at 14/8/2026 11:27:10 AM
+2026-08-14 11:27:20 Send email ran at 14/8/2026 11:27:20 AM
+2026-08-14 11:27:30 Send email ran at 14/8/2026 11:27:30 AM
+2026-08-14 11:27:40 Send email ran at 14/8/2026 11:27:40 AM
+2026-08-14 11:27:50 Send email ran at 14/8/2026 11:27:50 AM
+2026-08-14 11:28:00 Send email ran at 14/8/2026 11:28:00 AM
+2026-08-14 11:28:10 Send email ran at 14/8/2026 11:28:10 AM
+2026-08-14 11:28:20 Send email ran at 14/8/2026 11:28:20 AM
+2026-08-14 11:28:30 Send email ran at 14/8/2026 11:28:30 AM
+2026-08-14 11:28:34 SMTP Error: The SMTP server requires a secure connection or the client was not authenticated. The server response was: 5.7.0 Authentication Required. For more information, go to
+2026-08-14 11:28:34 Message=The SMTP server requires a secure connection or the client was not authenticated. The server response was: 5.7.0 Authentication Required. For more information, go to, InnerException=, StackTrace=   at System.Net.Mail.MailCommand.CheckResponse(SmtpStatusCode statusCode, String response)
+   at System.Net.Mail.MailCommand.EndSend(IAsyncResult result)
+   at System.Net.Mail.SendMailAsyncResult.SendMailFromCompleted(IAsyncResult result)
+--- End of stack trace from previous location ---
+   at System.Net.Mail.SendMailAsyncResult.End(IAsyncResult result)
+   at System.Net.Mail.SmtpClient.SendMailCallback(IAsyncResult result)
+--- End of stack trace from previous location ---
+   at ECert.Services.EmailService.SendEmail(String subject, String toAddress, String body, Byte[] fileBytes, String fileName) in D:\work\gitlab\bimb-openapi\projects\ECert\ECert\Services\EmailService.cs:line 282
+2026-08-14 11:28:40 Send email ran at 14/8/2026 11:28:40 AM
+2026-08-14 11:28:50 Send email ran at 14/8/2026 11:28:50 AM
+2026-08-14 11:29:00 Send email ran at 14/8/2026 11:29:00 AM
+2026-08-14 11:30:09 Send email ran at 14/8/2026 11:30:09 AM
+2026-08-14 11:30:09 Send email ran at 14/8/2026 11:30:09 AM
+2026-08-14 11:30:10 Send email ran at 14/8/2026 11:30:10 AM
+2026-08-14 11:30:11 SMTP Error: The SMTP server requires a secure connection or the client was not authenticated. The server response was: 5.7.0 Authentication Required. For more information, go to
+2026-08-14 11:30:11 Message=The SMTP server requires a secure connection or the client was not authenticated. The server response was: 5.7.0 Authentication Required. For more information, go to, InnerException=, StackTrace=   at System.Net.Mail.MailCommand.CheckResponse(SmtpStatusCode statusCode, String response)
+   at System.Net.Mail.MailCommand.EndSend(IAsyncResult result)
+   at System.Net.Mail.SendMailAsyncResult.SendMailFromCompleted(IAsyncResult result)
+--- End of stack trace from previous location ---
+   at System.Net.Mail.SendMailAsyncResult.End(IAsyncResult result)
+   at System.Net.Mail.SmtpClient.SendMailCallback(IAsyncResult result)
+--- End of stack trace from previous location ---
+   at ECert.Services.EmailService.SendEmail(String subject, String toAddress, String body, Byte[] fileBytes, String fileName) in D:\work\gitlab\bimb-openapi\projects\ECert\ECert\Services\EmailService.cs:line 282
+2026-08-14 11:30:20 Send email ran at 14/8/2026 11:30:20 AM
+2026-08-14 11:30:30 Send email ran at 14/8/2026 11:30:30 AM
+2026-08-14 11:30:40 Send email ran at 14/8/2026 11:30:40 AM
+2026-08-14 11:30:50 Send email ran at 14/8/2026 11:30:50 AM
+2026-08-14 11:31:00 Send email ran at 14/8/2026 11:31:00 AM
+2026-08-14 11:31:10 Send email ran at 14/8/2026 11:31:10 AM
+2026-08-14 11:31:20 Send email ran at 14/8/2026 11:31:20 AM
+2026-08-14 11:31:30 Send email ran at 14/8/2026 11:31:30 AM
+2026-08-14 11:31:40 Send email ran at 14/8/2026 11:31:40 AM
+2026-08-14 11:31:50 Send email ran at 14/8/2026 11:31:50 AM
+2026-08-14 11:32:00 Send email ran at 14/8/2026 11:32:00 AM
+2026-08-14 11:32:10 Send email ran at 14/8/2026 11:32:10 AM
+2026-08-14 11:32:11 SMTP Error: The SMTP server requires a secure connection or the client was not authenticated. The server response was: 5.7.0 Authentication Required. For more information, go to
+2026-08-14 11:32:11 Message=The SMTP server requires a secure connection or the client was not authenticated. The server response was: 5.7.0 Authentication Required. For more information, go to, InnerException=, StackTrace=   at System.Net.Mail.MailCommand.CheckResponse(SmtpStatusCode statusCode, String response)
+   at System.Net.Mail.MailCommand.EndSend(IAsyncResult result)
+   at System.Net.Mail.SendMailAsyncResult.SendMailFromCompleted(IAsyncResult result)
+--- End of stack trace from previous location ---
+   at System.Net.Mail.SendMailAsyncResult.End(IAsyncResult result)
+   at System.Net.Mail.SmtpClient.SendMailCallback(IAsyncResult result)
+--- End of stack trace from previous location ---
+   at ECert.Services.EmailService.SendEmail(String subject, String toAddress, String body, Byte[] fileBytes, String fileName)
+2026-08-14 11:32:20 Send email ran at 14/8/2026 11:32:20 AM
+2026-08-14 11:32:30 Send email ran at 14/8/2026 11:32:30 AM
+2026-08-14 11:32:34 SMTP Error: The SMTP server requires a secure connection or the client was not authenticated. The server response was: 5.7.0 Authentication Required. For more information, go to
+2026-08-14 11:32:34 Message=The SMTP server requires a secure connection or the client was not authenticated. The server response was: 5.7.0 Authentication Required. For more information, go to, InnerException=, StackTrace=   at System.Net.Mail.MailCommand.CheckResponse(SmtpStatusCode statusCode, String response)
+   at System.Net.Mail.MailCommand.EndSend(IAsyncResult result)
+   at System.Net.Mail.SendMailAsyncResult.SendMailFromCompleted(IAsyncResult result)
+--- End of stack trace from previous location ---
+   at System.Net.Mail.SendMailAsyncResult.End(IAsyncResult result)
+   at System.Net.Mail.SmtpClient.SendMailCallback(IAsyncResult result)
+--- End of stack trace from previous location ---
+   at ECert.Services.EmailService.SendEmail(String subject, String toAddress, String body, Byte[] fileBytes, String fileName)
+2026-08-14 11:32:40 Send email ran at 14/8/2026 11:32:40 AM
+2026-08-14 11:32:50 Send email ran at 14/8/2026 11:32:50 AM
+2026-08-14 11:33:00 Send email ran at 14/8/2026 11:33:00 AM
+2026-08-14 11:33:10 Send email ran at 14/8/2026 11:33:10 AM
+2026-08-14 11:33:20 Send email ran at 14/8/2026 11:33:20 AM
+2026-08-14 11:33:30 Send email ran at 14/8/2026 11:33:30 AM
+2026-08-14 11:33:40 Send email ran at 14/8/2026 11:33:40 AM
+2026-08-14 11:33:50 Send email ran at 14/8/2026 11:33:50 AM
+2026-08-14 11:34:00 Send email ran at 14/8/2026 11:34:00 AM
+2026-08-14 11:34:10 Send email ran at 14/8/2026 11:34:10 AM
+2026-08-14 11:34:20 Send email ran at 14/8/2026 11:34:20 AM
+2026-08-14 11:34:30 Send email ran at 14/8/2026 11:34:30 AM
+2026-08-14 11:34:40 Send email ran at 14/8/2026 11:34:40 AM
+2026-08-14 11:34:50 Send email ran at 14/8/2026 11:34:50 AM
+2026-08-14 11:35:00 Send email ran at 14/8/2026 11:35:00 AM
+2026-08-14 11:35:10 Send email ran at 14/8/2026 11:35:10 AM
+2026-08-14 11:35:20 Send email ran at 14/8/2026 11:35:20 AM
+2026-08-14 11:35:30 Send email ran at 14/8/2026 11:35:30 AM
+2026-08-14 11:35:40 Send email ran at 14/8/2026 11:35:40 AM
+2026-08-14 11:35:50 Send email ran at 14/8/2026 11:35:50 AM
+2026-08-14 11:36:00 Send email ran at 14/8/2026 11:36:00 AM
+2026-08-14 11:36:10 Send email ran at 14/8/2026 11:36:10 AM
+2026-08-14 11:36:20 Send email ran at 14/8/2026 11:36:20 AM
+2026-08-14 11:36:30 Send email ran at 14/8/2026 11:36:30 AM
+2026-08-14 11:36:40 Send email ran at 14/8/2026 11:36:40 AM
+2026-08-14 11:36:50 Send email ran at 14/8/2026 11:36:50 AM
+2026-08-14 11:37:00 Send email ran at 14/8/2026 11:37:00 AM
+2026-08-14 11:37:10 Send email ran at 14/8/2026 11:37:10 AM
+2026-08-14 11:37:20 Send email ran at 14/8/2026 11:37:20 AM
+2026-08-14 11:58:21 Send email ran at 14/8/2026 11:58:21 AM
+2026-08-14 12:00:03 Send email ran at 14/8/2026 12:00:03 PM
+2026-08-14 12:00:10 Send email ran at 14/8/2026 12:00:10 PM
+2026-08-14 12:00:20 Send email ran at 14/8/2026 12:00:20 PM
+2026-08-14 12:00:30 Send email ran at 14/8/2026 12:00:30 PM
+2026-08-14 12:00:40 Send email ran at 14/8/2026 12:00:40 PM
+2026-08-14 12:00:43 SMTP Error: The SMTP server requires a secure connection or the client was not authenticated. The server response was: 5.7.0 Authentication Required. For more information, go to
+2026-08-14 12:00:43 Message=The SMTP server requires a secure connection or the client was not authenticated. The server response was: 5.7.0 Authentication Required. For more information, go to, InnerException=, StackTrace=   at System.Net.Mail.MailCommand.CheckResponse(SmtpStatusCode statusCode, String response)
+   at System.Net.Mail.MailCommand.EndSend(IAsyncResult result)
+   at System.Net.Mail.SendMailAsyncResult.SendMailFromCompleted(IAsyncResult result)
+--- End of stack trace from previous location ---
+   at System.Net.Mail.SendMailAsyncResult.End(IAsyncResult result)
+   at System.Net.Mail.SmtpClient.SendMailCallback(IAsyncResult result)
+--- End of stack trace from previous location ---
+   at ECert.Services.EmailService.SendEmail(String subject, String toAddress, String body, Byte[] fileBytes, String fileName) in D:\work\gitlab\bimb-openapi\projects\ECert\ECert\Services\EmailService.cs:line 285
+2026-08-14 12:00:50 Send email ran at 14/8/2026 12:00:50 PM
+2026-08-14 12:01:00 Send email ran at 14/8/2026 12:01:00 PM
+2026-08-14 12:01:10 Send email ran at 14/8/2026 12:01:10 PM
+2026-08-14 12:01:10 SMTP Error: The SMTP server requires a secure connection or the client was not authenticated. The server response was: 5.7.0 Authentication Required. For more information, go to
+2026-08-14 12:01:10 Message=The SMTP server requires a secure connection or the client was not authenticated. The server response was: 5.7.0 Authentication Required. For more information, go to, InnerException=, StackTrace=   at System.Net.Mail.MailCommand.CheckResponse(SmtpStatusCode statusCode, String response)
+   at System.Net.Mail.MailCommand.EndSend(IAsyncResult result)
+   at System.Net.Mail.SendMailAsyncResult.SendMailFromCompleted(IAsyncResult result)
+--- End of stack trace from previous location ---
+   at System.Net.Mail.SendMailAsyncResult.End(IAsyncResult result)
+   at System.Net.Mail.SmtpClient.SendMailCallback(IAsyncResult result)
+--- End of stack trace from previous location ---
+   at ECert.Services.EmailService.SendEmail(String subject, String toAddress, String body, Byte[] fileBytes, String fileName) in D:\work\gitlab\bimb-openapi\projects\ECert\ECert\Services\EmailService.cs:line 285
+2026-08-14 12:01:24 Send email ran at 14/8/2026 12:01:24 PM
+2026-08-14 12:01:27 SMTP Error: The SMTP server requires a secure connection or the client was not authenticated. The server response was: 5.7.0 Authentication Required. For more information, go to
+2026-08-14 12:01:27 Message=The SMTP server requires a secure connection or the client was not authenticated. The server response was: 5.7.0 Authentication Required. For more information, go to, InnerException=, StackTrace=   at System.Net.Mail.MailCommand.CheckResponse(SmtpStatusCode statusCode, String response)
+   at System.Net.Mail.MailCommand.EndSend(IAsyncResult result)
+   at System.Net.Mail.SendMailAsyncResult.SendMailFromCompleted(IAsyncResult result)
+--- End of stack trace from previous location ---
+   at System.Net.Mail.SendMailAsyncResult.End(IAsyncResult result)
+   at System.Net.Mail.SmtpClient.SendMailCallback(IAsyncResult result)
+--- End of stack trace from previous location ---
+   at ECert.Services.EmailService.SendEmail(String subject, String toAddress, String body, Byte[] fileBytes, String fileName) in D:\work\gitlab\bimb-openapi\projects\ECert\ECert\Services\EmailService.cs:line 285
+2026-08-14 12:01:30 Send email ran at 14/8/2026 12:01:30 PM
+2026-08-14 12:01:40 Send email ran at 14/8/2026 12:01:40 PM
+2026-08-14 12:01:50 Send email ran at 14/8/2026 12:01:50 PM
+2026-08-14 12:02:00 Send email ran at 14/8/2026 12:02:00 PM
+2026-08-14 12:02:10 Send email ran at 14/8/2026 12:02:10 PM
+2026-08-14 12:02:20 Send email ran at 14/8/2026 12:02:20 PM
+2026-08-14 12:02:30 Send email ran at 14/8/2026 12:02:30 PM
+2026-08-14 12:02:40 Send email ran at 14/8/2026 12:02:40 PM
+2026-08-14 12:02:50 Send email ran at 14/8/2026 12:02:50 PM
+2026-08-14 12:03:00 Send email ran at 14/8/2026 12:03:00 PM
+2026-08-14 12:03:10 Send email ran at 14/8/2026 12:03:10 PM
+2026-08-14 12:03:20 Send email ran at 14/8/2026 12:03:20 PM
+2026-08-14 12:03:30 Send email ran at 14/8/2026 12:03:30 PM
+2026-08-14 12:03:40 Send email ran at 14/8/2026 12:03:40 PM
+2026-08-14 12:03:50 Send email ran at 14/8/2026 12:03:50 PM
+2026-08-14 12:04:00 Send email ran at 14/8/2026 12:04:00 PM
+2026-08-14 12:04:11 Send email ran at 14/8/2026 12:04:11 PM
+2026-08-14 12:04:20 Send email ran at 14/8/2026 12:04:20 PM
+2026-08-14 12:04:30 Send email ran at 14/8/2026 12:04:30 PM
+2026-08-14 12:04:40 Send email ran at 14/8/2026 12:04:40 PM
+2026-08-14 12:04:50 Send email ran at 14/8/2026 12:04:50 PM
+2026-08-14 12:05:00 Send email ran at 14/8/2026 12:05:00 PM
+2026-08-14 12:05:10 Send email ran at 14/8/2026 12:05:10 PM
+2026-08-14 12:05:20 Send email ran at 14/8/2026 12:05:20 PM
+2026-08-14 12:05:30 Send email ran at 14/8/2026 12:05:30 PM
+2026-08-14 12:05:34 [] Email is not whitelisted: faizzainal.work@gmail.com, skipping...
+2026-08-14 12:05:40 Send email ran at 14/8/2026 12:05:40 PM
+2026-08-14 12:05:50 Send email ran at 14/8/2026 12:05:50 PM
+2026-08-14 12:06:00 Send email ran at 14/8/2026 12:06:00 PM
+2026-08-14 12:06:10 Send email ran at 14/8/2026 12:06:10 PM
+2026-08-14 12:06:20 Send email ran at 14/8/2026 12:06:20 PM
+2026-08-14 12:06:42 Send email ran at 14/8/2026 12:06:42 PM
+2026-08-14 12:06:42 Send email ran at 14/8/2026 12:06:42 PM
+2026-08-14 12:06:53 Send email ran at 14/8/2026 12:06:53 PM
+2026-08-14 12:07:01 Send email ran at 14/8/2026 12:07:01 PM
+2026-08-14 12:07:10 Send email ran at 14/8/2026 12:07:10 PM
+2026-08-14 12:07:52 Send email ran at 14/8/2026 12:07:52 PM
+2026-08-14 12:08:00 Send email ran at 14/8/2026 12:08:00 PM
+2026-08-14 12:08:10 Send email ran at 14/8/2026 12:08:10 PM
+2026-08-14 12:08:20 Send email ran at 14/8/2026 12:08:20 PM
+2026-08-14 12:08:30 Send email ran at 14/8/2026 12:08:30 PM
+2026-08-14 12:08:32 SMTP Error: The SMTP server requires a secure connection or the client was not authenticated. The server response was: 5.7.0 Authentication Required. For more information, go to
+2026-08-14 12:08:32 Message=The SMTP server requires a secure connection or the client was not authenticated. The server response was: 5.7.0 Authentication Required. For more information, go to, InnerException=, StackTrace=   at System.Net.Mail.MailCommand.CheckResponse(SmtpStatusCode statusCode, String response)
+   at System.Net.Mail.MailCommand.EndSend(IAsyncResult result)
+   at System.Net.Mail.SendMailAsyncResult.SendMailFromCompleted(IAsyncResult result)
+--- End of stack trace from previous location ---
+   at System.Net.Mail.SendMailAsyncResult.End(IAsyncResult result)
+   at System.Net.Mail.SmtpClient.SendMailCallback(IAsyncResult result)
+--- End of stack trace from previous location ---
+   at ECert.Services.EmailService.SendEmail(String subject, String toAddress, String body, Byte[] fileBytes, String fileName) in D:\work\gitlab\bimb-openapi\projects\ECert\ECert\Services\EmailService.cs:line 282
+2026-08-14 12:08:39 [] Email is not whitelisted: faizzainal.work@gmail.com, skipping...
+2026-08-14 12:08:40 Send email ran at 14/8/2026 12:08:40 PM
+2026-08-14 12:08:50 Send email ran at 14/8/2026 12:08:50 PM
+2026-08-14 12:09:00 Send email ran at 14/8/2026 12:09:00 PM

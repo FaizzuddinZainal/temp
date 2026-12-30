@@ -1,0 +1,560 @@
+﻿@{
+    ViewData["Title"] = "Email queue";
+}
+
+<!-- ========================================
+     PAGE HEADER
+======================================== -->
+<div class="page-heading queue-page-heading">
+
+    <div>
+        <div class="eyebrow">
+            02 / EMAIL OPERATIONS
+        </div>
+
+        <h1>Email queue</h1>
+
+        <p class="subtitle">
+            Monitor pending messages and manage delivery retries.
+        </p>
+    </div>
+
+    <button type="button"
+            class="queue-refresh-btn"
+            id="refreshQueue">
+        <span>↻</span>
+        Refresh queue
+    </button>
+
+</div>
+
+
+<!-- ========================================
+     QUEUE METRICS
+======================================== -->
+<section class="queue-metrics">
+
+    <!-- Pending -->
+    <div class="card queue-metric-card">
+
+        <div class="queue-metric-label">
+            <span class="dot yellow"></span>
+            Pending
+        </div>
+
+        <div class="queue-metric-value">
+            104
+        </div>
+
+        <div class="queue-metric-description">
+            Waiting for first attempt
+        </div>
+
+    </div>
+
+    <!-- Retrying -->
+    <div class="card queue-metric-card">
+
+        <div class="queue-metric-label">
+            <span class="dot purple"></span>
+            Retrying
+        </div>
+
+        <div class="queue-metric-value">
+            24
+        </div>
+
+        <div class="queue-metric-description">
+            Scheduled for another attempt
+        </div>
+
+    </div>
+
+    <!-- Oldest Message -->
+    <div class="card queue-metric-card">
+
+        <div class="queue-metric-label">
+            <span class="dot muted-dot"></span>
+            Oldest message
+        </div>
+
+        <div class="queue-metric-value">
+            12m 08s
+        </div>
+
+        <div class="queue-metric-description">
+            Time in queue
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     QUEUED MESSAGES
+======================================== -->
+<section class="card queue-table-card">
+
+    <!-- Table Header -->
+    <div class="queue-table-header">
+
+        <div>
+            <h2 class="card-title">
+                Queued messages
+            </h2>
+
+            <p class="card-subtitle">
+                Current snapshot of messages waiting to send.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- Filters -->
+    <div class="queue-toolbar">
+
+        <div class="queue-search-wrapper">
+
+            <span class="queue-search-icon">⌕</span>
+
+            <input type="text"
+                   id="queueSearch"
+                   class="queue-search"
+                   placeholder="Search recipient, subject, or message ID"
+                   autocomplete="off" />
+
+        </div>
+
+        <div class="queue-filters">
+
+            <select id="statusFilter"
+                    class="queue-filter-select">
+                <option value="">All statuses</option>
+                <option value="Pending">Pending</option>
+                <option value="Retrying">Retrying</option>
+            </select>
+
+            <select id="priorityFilter"
+                    class="queue-filter-select">
+                <option value="">All priorities</option>
+                <option value="High">High</option>
+                <option value="Normal">Normal</option>
+                <option value="Low">Low</option>
+            </select>
+
+        </div>
+
+    </div>
+
+
+    <!-- Table -->
+    <div class="table-wrap">
+
+        <table class="queue-table" id="queueTable">
+
+            <thead>
+                <tr>
+                    <th>QUEUE ID</th>
+                    <th>CUSTOMER NAME</th>
+                    <th>ACCOUNT NUMBER</th>
+                    <th>EMAIL TYPE</th>
+                    <th>EMAIL ADDRESS</th>
+                    <th>CREATION DATE</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                @* <tr data-status="Pending" data-priority="High">
+                    <td class="message-id">MSG-84324</td>
+                    <td>
+                        <div class="queue-recipient">
+                            riley.park@example.com
+                        </div>
+                        <div class="queue-subject">
+                            Verify your email address
+                        </div>
+                    </td>
+                    <td>
+                        <span class="badge pending">● Pending</span>
+                    </td>
+                    <td>High</td>
+                    <td class="time">09:46:00</td>
+                    <td>
+                        <button class="queue-action-btn"
+                                type="button"
+                                aria-label="View message MSG-84324">···</button>
+                    </td>
+                </tr>
+
+                <tr data-status="Pending" data-priority="Normal">
+                    <td class="message-id">MSG-84323</td>
+                    <td>
+                        <div class="queue-recipient">
+                            finance@example.com
+                        </div>
+                        <div class="queue-subject">
+                            December statement
+                        </div>
+                    </td>
+                    <td>
+                        <span class="badge pending">● Pending</span>
+                    </td>
+                    <td>Normal</td>
+                    <td class="time">09:45:00</td>
+                    <td>
+                        <button class="queue-action-btn"
+                                type="button"
+                                aria-label="View message MSG-84323">···</button>
+                    </td>
+                </tr>
+
+                <tr data-status="Retrying" data-priority="High">
+                    <td class="message-id">MSG-84321</td>
+                    <td>
+                        <div class="queue-recipient">
+                            aisha.rao@example.com
+                        </div>
+                        <div class="queue-subject">
+                            Your receipt is ready
+                        </div>
+                    </td>
+                    <td>
+                        <span class="badge retrying">● Retrying</span>
+                    </td>
+                    <td>High</td>
+                    <td class="time">09:46:30</td>
+                    <td>
+                        <button class="queue-action-btn"
+                                type="button"
+                                aria-label="View message MSG-84321">···</button>
+                    </td>
+                </tr>
+
+                <tr data-status="Pending" data-priority="Normal">
+                    <td class="message-id">MSG-84317</td>
+                    <td>
+                        <div class="queue-recipient">
+                            support@example.com
+                        </div>
+                        <div class="queue-subject">
+                            New support request
+                        </div>
+                    </td>
+                    <td>
+                        <span class="badge pending">● Pending</span>
+                    </td>
+                    <td>Normal</td>
+                    <td class="time">09:45:10</td>
+                    <td>
+                        <button class="queue-action-btn"
+                                type="button"
+                                aria-label="View message MSG-84317">···</button>
+                    </td>
+                </tr>
+
+                <tr data-status="Pending" data-priority="Normal">
+                    <td class="message-id">MSG-84311</td>
+                    <td>
+                        <div class="queue-recipient">
+                            team@example.com
+                        </div>
+                        <div class="queue-subject">
+                            Weekly workspace digest
+                        </div>
+                    </td>
+                    <td>
+                        <span class="badge pending">● Pending</span>
+                    </td>
+                    <td>Normal</td>
+                    <td class="time">09:45:15</td>
+                    <td>
+                        <button class="queue-action-btn"
+                                type="button"
+                                aria-label="View message MSG-84311">···</button>
+                    </td>
+                </tr>
+
+                <tr data-status="Retrying" data-priority="High">
+                    <td class="message-id">MSG-84309</td>
+                    <td>
+                        <div class="queue-recipient">
+                            elena.mora@example.com
+                        </div>
+                        <div class="queue-subject">
+                            Two-step verification code
+                        </div>
+                    </td>
+                    <td>
+                        <span class="badge retrying">● Retrying</span>
+                    </td>
+                    <td>High</td>
+                    <td class="time">09:48:00</td>
+                    <td>
+                        <button class="queue-action-btn"
+                                type="button"
+                                aria-label="View message MSG-84309">···</button>
+                    </td>
+                </tr>
+
+                <tr data-status="Pending" data-priority="Normal">
+                    <td class="message-id">MSG-84302</td>
+                    <td>
+                        <div class="queue-recipient">
+                            orders@example.com
+                        </div>
+                        <div class="queue-subject">
+                            Order confirmation
+                        </div>
+                    </td>
+                    <td>
+                        <span class="badge pending">● Pending</span>
+                    </td>
+                    <td>Normal</td>
+                    <td class="time">09:45:30</td>
+                    <td>
+                        <button class="queue-action-btn"
+                                type="button"
+                                aria-label="View message MSG-84302">···</button>
+                    </td>
+                </tr>
+
+                <tr data-status="Retrying" data-priority="Normal">
+                    <td class="message-id">MSG-84299</td>
+                    <td>
+                        <div class="queue-recipient">
+                            avery.kim@example.com
+                        </div>
+                        <div class="queue-subject">
+                            Workspace invitation
+                        </div>
+                    </td>
+                    <td>
+                        <span class="badge retrying">● Retrying</span>
+                    </td>
+                    <td>Normal</td>
+                    <td class="time">09:50:00</td>
+                    <td>
+                        <button class="queue-action-btn"
+                                type="button"
+                                aria-label="View message MSG-84299">···</button>
+                    </td>
+                </tr> *@
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+    <!-- Table Footer -->
+    <div class="queue-table-footer">
+
+        <div class="queue-pagination-info" id="queuePaginationInfo">
+            Showing 1-8 of 128 messages
+        </div>
+
+        <div class="queue-pagination">
+            <button type="button"
+                    class="queue-page-btn"
+                    id="prevPage"
+                    aria-label="Previous page">
+                ‹
+            </button>
+
+            <span class="queue-current-page" id="currentPage">
+                1
+            </span>
+
+            <button type="button"
+                    class="queue-page-btn"
+                    id="nextPage"
+                    aria-label="Next page">
+                ›
+            </button>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     QUEUE INFORMATION
+======================================== -->
+<div class="queue-info-bar">
+    <span>ⓘ</span>
+    Queue refreshes every 30 seconds.
+    Next-attempt times are shown in UTC.
+</div>
+
+
+@* @section Scripts {
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const searchInput = document.getElementById("queueSearch");
+    const statusFilter = document.getElementById("statusFilter");
+    const priorityFilter = document.getElementById("priorityFilter");
+
+    const rows = Array.from(
+        document.querySelectorAll("#queueTable tbody tr")
+    );
+
+    const pageSize = 8;
+    let currentPage = 1;
+
+    const paginationInfo = document.getElementById("queuePaginationInfo");
+    const currentPageLabel = document.getElementById("currentPage");
+
+    function filterTable() {
+
+        const search = searchInput.value.toLowerCase().trim();
+        const status = statusFilter.value;
+        const priority = priorityFilter.value;
+
+        const filteredRows = rows.filter(row => {
+
+            const text = row.textContent.toLowerCase();
+
+            const matchSearch = text.includes(search);
+
+            const matchStatus =
+                !status || row.dataset.status === status;
+
+            const matchPriority =
+                !priority || row.dataset.priority === priority;
+
+            return matchSearch && matchStatus && matchPriority;
+        });
+
+        const totalPages = Math.max(
+            1,
+            Math.ceil(filteredRows.length / pageSize)
+        );
+
+        currentPage = Math.min(currentPage, totalPages);
+
+        rows.forEach(row => row.style.display = "none");
+
+        const start = (currentPage - 1) * pageSize;
+        const end = start + pageSize;
+
+        filteredRows.slice(start, end).forEach(row => {
+            row.style.display = "";
+        });
+
+        const showingStart =
+            filteredRows.length === 0 ? 0 : start + 1;
+
+        const showingEnd = Math.min(end, filteredRows.length);
+
+        paginationInfo.textContent =
+            `Showing ${showingStart}-${showingEnd} of ${filteredRows.length} messages`;
+
+        currentPageLabel.textContent = currentPage;
+
+        document.getElementById("prevPage").disabled =
+            currentPage === 1;
+
+        document.getElementById("nextPage").disabled =
+            currentPage >= totalPages;
+    }
+
+    searchInput.addEventListener("input", function () {
+        currentPage = 1;
+        filterTable();
+    });
+
+    statusFilter.addEventListener("change", function () {
+        currentPage = 1;
+        filterTable();
+    });
+
+    priorityFilter.addEventListener("change", function () {
+        currentPage = 1;
+        filterTable();
+    });
+
+    document.getElementById("prevPage")
+        .addEventListener("click", function () {
+            if (currentPage > 1) {
+                currentPage--;
+                filterTable();
+            }
+        });
+
+    document.getElementById("nextPage")
+        .addEventListener("click", function () {
+            currentPage++;
+            filterTable();
+        });
+
+    document.getElementById("refreshQueue")
+        .addEventListener("click", function () {
+            filterTable();
+        });
+
+    document.querySelectorAll(".queue-action-btn")
+        .forEach(button => {
+            button.addEventListener("click", function () {
+                const row = this.closest("tr");
+                const messageId =
+                    row.querySelector(".message-id").textContent.trim();
+
+                alert("Message details: " + messageId);
+            });
+        });
+
+    filterTable();
+
+});
+</script>
+} *@
+
+<script>
+    $(document).ready(function () {
+        var table = $('#queueTable').DataTable({
+            // columnDefs: [
+            //     { orderable: false, targets: 0 } disables sort on first column
+            // ],
+            processing: true,
+            serverSide: true,
+
+            ajax: {
+                url: '@Url.Action("Queue", "Email")',
+                type: "POST",
+                contentType: 'application/json',
+                data: function (d) {
+                    return JSON.stringify(d);
+                },
+                beforeSend: function () {
+                    // showSpinner();
+                },
+                complete: function () {
+                    // fadeSpinner();
+                },
+                error: function (xhr) {
+                    console.error('AJAX error', xhr);
+                    // fadeSpinner();
+                }
+            },
+            columns: [
+                { data: 'guid' },
+                { data: 'customerName' },
+                { data: 'accountNumber' },
+                { data: 'emailType' },
+                { data: 'recipientEmail' },
+                { data: 'createdDate' },
+            ],
+            paging: true,
+            searching: false,
+            info: true,
+            lengthChange: true,
+            lengthMenu: [[5, 10, 25, 50, 1000000], [5, 10, 25, 50, "All"]],
+            pageLength: 10,
+        });
+     })
+</script>

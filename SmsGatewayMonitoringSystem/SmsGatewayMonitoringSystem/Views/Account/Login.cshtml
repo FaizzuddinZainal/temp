@@ -1,0 +1,276 @@
+@model SmsGatewayMonitoringSystem.Models.LoginVm
+
+@{
+    ViewData["Title"] = "Sign in";
+    Layout = "_LoginLayout";
+}
+
+<div class="login-page">
+
+    <!-- LEFT PANEL -->
+    <section class="login-left">
+
+        <!-- Brand -->
+        <div class="login-brand">
+            <div class="login-brand-icon">✉</div>
+
+            <div>
+                <div class="login-brand-name">RelayOps</div>
+                <div class="login-brand-sub">EMAIL MONITORING</div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="login-hero">
+
+            <div class="login-eyebrow">
+                <span>●</span> EMAIL OPERATIONS CONSOLE
+            </div>
+
+            <h1>
+                Know where every<br />
+                message stands.
+            </h1>
+
+            <p class="login-hero-description">
+                Track delivery, spot delays, and investigate failures
+                <br class="desktop-break" />
+                from a single workspace.
+            </p>
+
+            <!-- Mail Flow Illustration -->
+            <div class="mail-flow-card">
+
+                <div class="mail-flow-header">
+                    <span>MAIL FLOW</span>
+
+                    <span class="flow-operational">
+                        ● OPERATIONAL
+                    </span>
+                </div>
+
+                <div class="mail-flow">
+
+                    <div class="flow-step">
+                        <div class="flow-step-top">
+                            <span class="flow-icon">✉</span>
+                            <span class="flow-number">01</span>
+                        </div>
+
+                        <strong>Accepted</strong>
+                    </div>
+
+                    <div class="flow-connector">
+                        <span></span>
+                    </div>
+
+                    <div class="flow-step">
+                        <div class="flow-step-top">
+                            <span class="flow-icon">▤</span>
+                            <span class="flow-number">02</span>
+                        </div>
+
+                        <strong>Queued</strong>
+                    </div>
+
+                    <div class="flow-connector">
+                        <span></span>
+                    </div>
+
+                    <div class="flow-step">
+                        <div class="flow-step-top">
+                            <span class="flow-icon flow-success">✓</span>
+                            <span class="flow-number">03</span>
+                        </div>
+
+                        <strong>Delivered</strong>
+                    </div>
+
+                </div>
+
+                <div class="flow-caption">
+                    <span>●</span> Accepted → queued → delivered
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Footer -->
+        <div class="login-left-footer">
+            <span>© 2026 RelayOps</span>
+            <span>WORKSPACE ACCESS</span>
+        </div>
+
+    </section>
+
+
+    <!-- RIGHT PANEL -->
+    <section class="login-right">
+
+        <div class="login-right-header">
+
+            <span>OPERATIONS WORKSPACE</span>
+
+            <span class="secure-access">
+                ♙ Secure access
+            </span>
+
+        </div>
+
+        <div class="login-form-container">
+
+            <div class="login-form-heading">
+
+                <div class="login-eyebrow">
+                    WORKSPACE SIGN-IN
+                </div>
+
+                <h2>Sign in</h2>
+
+                <p>
+                    Use your work email to open RelayOps.
+                </p>
+
+            </div>
+
+            <form asp-controller="Account"
+                  asp-action="Login"
+                  method="post"
+                  id="loginForm">
+
+                @Html.AntiForgeryToken()
+
+                <div asp-validation-summary="ModelOnly"
+                     class="login-validation"></div>
+
+                <!-- Email -->
+                <div class="login-form-group">
+
+                    <label asp-for="Email">
+                        Work email
+                    </label>
+
+                    <div class="login-input-wrapper">
+
+                        <span class="login-input-icon">✉</span>
+
+                        <input asp-for="Email"
+                               type="email"
+                               placeholder="you@example.com"
+                               autocomplete="username" />
+
+                    </div>
+
+                    <span asp-validation-for="Email"
+                          class="login-field-error"></span>
+
+                </div>
+
+                <!-- Password -->
+                <div class="login-form-group">
+
+                    <label asp-for="Password">
+                        Password
+                    </label>
+
+                    <div class="login-input-wrapper">
+
+                        <span class="login-input-icon">♙</span>
+
+                        <input asp-for="Password"
+                               type="password"
+                               placeholder="Enter your password"
+                               autocomplete="current-password" />
+
+                        <button type="button"
+                                class="password-toggle"
+                                id="togglePassword"
+                                aria-label="Show password"
+                                aria-pressed="false">
+                            ◉
+                        </button>
+
+                    </div>
+
+                    <span asp-validation-for="Password"
+                          class="login-field-error"></span>
+
+                </div>
+
+                <!-- Options -->
+                <div class="login-options">
+
+                    <label class="remember-label">
+                        <input asp-for="RememberMe" />
+                        <span>Remember me</span>
+                    </label>
+
+                    <a asp-controller="Account"
+                       asp-action="ForgotPassword"
+                       class="forgot-link">
+                        Forgot password?
+                    </a>
+
+                </div>
+
+                <!-- Submit -->
+                <button type="submit"
+                        class="login-submit"
+                        id="signInButton">
+
+                    <span>Sign in</span>
+                    <span>→</span>
+
+                </button>
+
+            </form>
+
+            <div class="login-contact">
+                Need access?
+                <a href="mailto:administrator@example.com">
+                    Contact your administrator
+                </a>
+            </div>
+
+        </div>
+
+        <div class="login-right-footer">
+            For authorized workspace users only.
+        </div>
+
+    </section>
+
+</div>
+
+@section Scripts {
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const toggleButton = document.getElementById("togglePassword");
+    const passwordInput = document.getElementById("Password");
+
+    toggleButton.addEventListener("click", function () {
+        const isHidden = passwordInput.type === "password";
+
+        passwordInput.type = isHidden ? "text" : "password";
+        toggleButton.setAttribute("aria-pressed", String(isHidden));
+        toggleButton.setAttribute(
+            "aria-label",
+            isHidden ? "Hide password" : "Show password"
+        );
+    });
+
+    const form = document.getElementById("loginForm");
+    const submitButton = document.getElementById("signInButton");
+
+    form.addEventListener("submit", function () {
+        if (form.checkValidity()) {
+            submitButton.disabled = true;
+            submitButton.textContent = "Signing in...";
+        }
+    });
+
+});
+</script>
+}

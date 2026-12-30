@@ -1,0 +1,151 @@
+2026-08-14 10:57:00 Extract data ran at 14/8/2026 10:57:00 AM
+2026-08-14 10:57:16 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-08-14 10:57:16 Extract data ran at 14/8/2026 10:57:16 AM
+2026-08-14 10:57:16 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-08-14 10:57:20 Extract data ran at 14/8/2026 10:57:20 AM
+2026-08-14 10:57:20 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-08-14 10:57:30 Extract data ran at 14/8/2026 10:57:30 AM
+2026-08-14 10:57:45 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-08-14 10:57:45 Extract data ran at 14/8/2026 10:57:45 AM
+2026-08-14 10:57:45 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-08-14 10:57:50 Extract data ran at 14/8/2026 10:57:50 AM
+2026-08-14 10:57:50 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-08-14 10:58:00 Extract data ran at 14/8/2026 10:58:00 AM
+2026-08-14 10:58:15 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-08-14 10:58:15 Extract data ran at 14/8/2026 10:58:15 AM
+2026-08-14 10:58:15 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-08-14 10:58:20 Extract data ran at 14/8/2026 10:58:20 AM
+2026-08-14 10:58:20 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-08-14 10:58:30 Extract data ran at 14/8/2026 10:58:30 AM
+2026-08-14 10:58:30 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-08-14 10:58:40 Extract data ran at 14/8/2026 10:58:40 AM
+2026-08-14 11:21:40 Extract data ran at 14/8/2026 11:21:40 AM
+2026-08-14 11:21:55 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-08-14 11:21:55 Extract data ran at 14/8/2026 11:21:55 AM
+2026-08-14 11:21:55 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-08-14 11:22:00 Extract data ran at 14/8/2026 11:22:00 AM
+2026-08-14 11:22:00 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-08-14 11:22:10 Extract data ran at 14/8/2026 11:22:10 AM
+2026-08-14 11:22:25 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-08-14 11:22:25 Extract data ran at 14/8/2026 11:22:25 AM
+2026-08-14 11:22:25 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-08-14 11:22:30 Extract data ran at 14/8/2026 11:22:30 AM
+2026-08-14 11:22:30 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-08-14 11:26:30 Extract data ran at 14/8/2026 11:26:30 AM
+2026-08-14 11:26:45 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-08-14 11:26:45 Extract data ran at 14/8/2026 11:26:45 AM
+2026-08-14 11:26:45 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-08-14 11:26:50 Extract data ran at 14/8/2026 11:26:50 AM
+2026-08-14 11:26:50 Extracting failed: A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: Named Pipes Provider, error: 40 - Could not open a connection to SQL Server)
+2026-08-14 11:27:00 Extract data ran at 14/8/2026 11:27:00 AM
+2026-08-14 11:27:10 Extract data ran at 14/8/2026 11:27:10 AM
+2026-08-14 11:27:20 Extract data ran at 14/8/2026 11:27:20 AM
+2026-08-14 11:27:30 Extract data ran at 14/8/2026 11:27:30 AM
+2026-08-14 11:27:40 Extract data ran at 14/8/2026 11:27:40 AM
+2026-08-14 11:27:50 Extract data ran at 14/8/2026 11:27:50 AM
+2026-08-14 11:28:00 Extract data ran at 14/8/2026 11:28:00 AM
+2026-08-14 11:28:10 Extract data ran at 14/8/2026 11:28:10 AM
+2026-08-14 11:28:20 Extract data ran at 14/8/2026 11:28:20 AM
+2026-08-14 11:28:30 Extract data ran at 14/8/2026 11:28:30 AM
+2026-08-14 11:28:40 Extract data ran at 14/8/2026 11:28:40 AM
+2026-08-14 11:28:50 Extract data ran at 14/8/2026 11:28:50 AM
+2026-08-14 11:29:00 Extract data ran at 14/8/2026 11:29:00 AM
+2026-08-14 11:30:09 Extract data ran at 14/8/2026 11:30:09 AM
+2026-08-14 11:30:09 Extract data ran at 14/8/2026 11:30:09 AM
+2026-08-14 11:30:10 Extract data ran at 14/8/2026 11:30:10 AM
+2026-08-14 11:30:20 Extract data ran at 14/8/2026 11:30:20 AM
+2026-08-14 11:30:30 Extract data ran at 14/8/2026 11:30:30 AM
+2026-08-14 11:30:40 Extract data ran at 14/8/2026 11:30:40 AM
+2026-08-14 11:30:50 Extract data ran at 14/8/2026 11:30:50 AM
+2026-08-14 11:31:00 Extract data ran at 14/8/2026 11:31:00 AM
+2026-08-14 11:31:10 Extract data ran at 14/8/2026 11:31:10 AM
+2026-08-14 11:31:20 Extract data ran at 14/8/2026 11:31:20 AM
+2026-08-14 11:31:30 Extract data ran at 14/8/2026 11:31:30 AM
+2026-08-14 11:31:40 Extract data ran at 14/8/2026 11:31:40 AM
+2026-08-14 11:31:50 Extract data ran at 14/8/2026 11:31:50 AM
+2026-08-14 11:32:00 Extract data ran at 14/8/2026 11:32:00 AM
+2026-08-14 11:32:10 Extract data ran at 14/8/2026 11:32:10 AM
+2026-08-14 11:32:20 Extract data ran at 14/8/2026 11:32:20 AM
+2026-08-14 11:32:30 Extract data ran at 14/8/2026 11:32:30 AM
+2026-08-14 11:32:40 Extract data ran at 14/8/2026 11:32:40 AM
+2026-08-14 11:32:50 Extract data ran at 14/8/2026 11:32:50 AM
+2026-08-14 11:33:00 Extract data ran at 14/8/2026 11:33:00 AM
+2026-08-14 11:33:10 Extract data ran at 14/8/2026 11:33:10 AM
+2026-08-14 11:33:20 Extract data ran at 14/8/2026 11:33:20 AM
+2026-08-14 11:33:30 Extract data ran at 14/8/2026 11:33:30 AM
+2026-08-14 11:33:40 Extract data ran at 14/8/2026 11:33:40 AM
+2026-08-14 11:33:50 Extract data ran at 14/8/2026 11:33:50 AM
+2026-08-14 11:34:00 Extract data ran at 14/8/2026 11:34:00 AM
+2026-08-14 11:34:10 Extract data ran at 14/8/2026 11:34:10 AM
+2026-08-14 11:34:20 Extract data ran at 14/8/2026 11:34:20 AM
+2026-08-14 11:34:30 Extract data ran at 14/8/2026 11:34:30 AM
+2026-08-14 11:34:40 Extract data ran at 14/8/2026 11:34:40 AM
+2026-08-14 11:34:50 Extract data ran at 14/8/2026 11:34:50 AM
+2026-08-14 11:35:00 Extract data ran at 14/8/2026 11:35:00 AM
+2026-08-14 11:35:10 Extract data ran at 14/8/2026 11:35:10 AM
+2026-08-14 11:35:20 Extract data ran at 14/8/2026 11:35:20 AM
+2026-08-14 11:35:30 Extract data ran at 14/8/2026 11:35:30 AM
+2026-08-14 11:35:40 Extract data ran at 14/8/2026 11:35:40 AM
+2026-08-14 11:35:50 Extract data ran at 14/8/2026 11:35:50 AM
+2026-08-14 11:36:00 Extract data ran at 14/8/2026 11:36:00 AM
+2026-08-14 11:36:10 Extract data ran at 14/8/2026 11:36:10 AM
+2026-08-14 11:36:20 Extract data ran at 14/8/2026 11:36:20 AM
+2026-08-14 11:36:30 Extract data ran at 14/8/2026 11:36:30 AM
+2026-08-14 11:36:40 Extract data ran at 14/8/2026 11:36:40 AM
+2026-08-14 11:36:50 Extract data ran at 14/8/2026 11:36:50 AM
+2026-08-14 11:37:00 Extract data ran at 14/8/2026 11:37:00 AM
+2026-08-14 11:37:10 Extract data ran at 14/8/2026 11:37:10 AM
+2026-08-14 11:37:20 Extract data ran at 14/8/2026 11:37:20 AM
+2026-08-14 11:58:21 Extract data ran at 14/8/2026 11:58:21 AM
+2026-08-14 12:00:00 Extract data ran at 14/8/2026 12:00:00 PM
+2026-08-14 12:00:10 Extract data ran at 14/8/2026 12:00:10 PM
+2026-08-14 12:00:20 Extract data ran at 14/8/2026 12:00:20 PM
+2026-08-14 12:00:30 Extract data ran at 14/8/2026 12:00:30 PM
+2026-08-14 12:00:40 Extract data ran at 14/8/2026 12:00:40 PM
+2026-08-14 12:00:50 Extract data ran at 14/8/2026 12:00:50 PM
+2026-08-14 12:01:00 Extract data ran at 14/8/2026 12:01:00 PM
+2026-08-14 12:01:10 Extract data ran at 14/8/2026 12:01:10 PM
+2026-08-14 12:01:20 Extract data ran at 14/8/2026 12:01:20 PM
+2026-08-14 12:01:30 Extract data ran at 14/8/2026 12:01:30 PM
+2026-08-14 12:01:40 Extract data ran at 14/8/2026 12:01:40 PM
+2026-08-14 12:01:50 Extract data ran at 14/8/2026 12:01:50 PM
+2026-08-14 12:02:00 Extract data ran at 14/8/2026 12:02:00 PM
+2026-08-14 12:02:10 Extract data ran at 14/8/2026 12:02:10 PM
+2026-08-14 12:02:20 Extract data ran at 14/8/2026 12:02:20 PM
+2026-08-14 12:02:30 Extract data ran at 14/8/2026 12:02:30 PM
+2026-08-14 12:02:40 Extract data ran at 14/8/2026 12:02:40 PM
+2026-08-14 12:02:50 Extract data ran at 14/8/2026 12:02:50 PM
+2026-08-14 12:03:00 Extract data ran at 14/8/2026 12:03:00 PM
+2026-08-14 12:03:10 Extract data ran at 14/8/2026 12:03:10 PM
+2026-08-14 12:03:20 Extract data ran at 14/8/2026 12:03:20 PM
+2026-08-14 12:03:30 Extract data ran at 14/8/2026 12:03:30 PM
+2026-08-14 12:03:40 Extract data ran at 14/8/2026 12:03:40 PM
+2026-08-14 12:03:50 Extract data ran at 14/8/2026 12:03:50 PM
+2026-08-14 12:04:00 Extract data ran at 14/8/2026 12:04:00 PM
+2026-08-14 12:04:11 Extract data ran at 14/8/2026 12:04:11 PM
+2026-08-14 12:04:20 Extract data ran at 14/8/2026 12:04:20 PM
+2026-08-14 12:04:30 Extract data ran at 14/8/2026 12:04:30 PM
+2026-08-14 12:04:40 Extract data ran at 14/8/2026 12:04:40 PM
+2026-08-14 12:04:50 Extract data ran at 14/8/2026 12:04:50 PM
+2026-08-14 12:05:00 Extract data ran at 14/8/2026 12:05:00 PM
+2026-08-14 12:05:10 Extract data ran at 14/8/2026 12:05:10 PM
+2026-08-14 12:05:20 Extract data ran at 14/8/2026 12:05:20 PM
+2026-08-14 12:05:30 Extract data ran at 14/8/2026 12:05:30 PM
+2026-08-14 12:05:40 Extract data ran at 14/8/2026 12:05:40 PM
+2026-08-14 12:05:50 Extract data ran at 14/8/2026 12:05:50 PM
+2026-08-14 12:06:00 Extract data ran at 14/8/2026 12:06:00 PM
+2026-08-14 12:06:10 Extract data ran at 14/8/2026 12:06:10 PM
+2026-08-14 12:06:20 Extract data ran at 14/8/2026 12:06:20 PM
+2026-08-14 12:06:42 Extract data ran at 14/8/2026 12:06:42 PM
+2026-08-14 12:06:42 Extract data ran at 14/8/2026 12:06:42 PM
+2026-08-14 12:06:50 Extract data ran at 14/8/2026 12:06:50 PM
+2026-08-14 12:07:01 Extract data ran at 14/8/2026 12:07:01 PM
+2026-08-14 12:07:10 Extract data ran at 14/8/2026 12:07:10 PM
+2026-08-14 12:07:51 Extract data ran at 14/8/2026 12:07:51 PM
+2026-08-14 12:08:00 Extract data ran at 14/8/2026 12:08:00 PM
+2026-08-14 12:08:10 Extract data ran at 14/8/2026 12:08:10 PM
+2026-08-14 12:08:20 Extract data ran at 14/8/2026 12:08:20 PM
+2026-08-14 12:08:30 Extract data ran at 14/8/2026 12:08:30 PM
+2026-08-14 12:08:40 Extract data ran at 14/8/2026 12:08:40 PM
+2026-08-14 12:08:50 Extract data ran at 14/8/2026 12:08:50 PM
+2026-08-14 12:09:00 Extract data ran at 14/8/2026 12:09:00 PM

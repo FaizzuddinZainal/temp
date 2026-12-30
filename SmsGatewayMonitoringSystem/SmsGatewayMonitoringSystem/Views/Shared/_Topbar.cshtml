@@ -1,0 +1,42 @@
+﻿@{
+    var pageTitle = ViewData["Title"]?.ToString() ?? "Dashboard";
+}
+
+<header class="topbar">
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+
+        <span>Workspace</span>
+
+        <span class="breadcrumb-separator">
+            /
+        </span>
+
+        <strong>
+            @pageTitle
+        </strong>
+
+    </div>
+
+    <!-- Right Actions -->
+    <div class="top-actions">
+
+        <!-- System Status -->
+        <div class="system-status">
+            <span class="status-dot">●</span>
+            All systems operational
+        </div>
+
+        <!-- Notification -->
+        <button type="button"
+                class="bell"
+                aria-label="Notifications">
+
+            ♧
+
+        </button>
+
+    </div>
+
+</header>

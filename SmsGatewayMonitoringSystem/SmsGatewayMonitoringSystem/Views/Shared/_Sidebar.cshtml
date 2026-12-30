@@ -1,0 +1,197 @@
+﻿@{
+    var controller = ViewContext.RouteData.Values["controller"]?.ToString();
+    var action = ViewContext.RouteData.Values["action"]?.ToString();
+
+    var isDashboard = controller == "Dashboard" && action == "Index";
+
+    var isHealth = controller == "Health" && action == "Index";
+    
+    var isEmailQueue = controller == "Email" && action == "Queue";
+    var isEmailLog = controller == "Email" && action == "Log";
+    var isEmailActive = isEmailQueue || isEmailLog;
+
+    var isArchiveAccConfirmation = controller == "Archive" && action == "AccConfirmation";
+    var isArchiveECert = controller == "Archive" && action == "ECert";
+    var isArchiveActive = isArchiveAccConfirmation || isArchiveECert;
+
+    var isUserActive = controller == "User" && action == "Index";
+}
+
+<aside class="sidebar">
+
+    <!-- Logo -->
+    <div class="brand">
+        <div class="brand-icon">✉</div>
+
+        <div>
+            <div class="brand-name">RelayOps</div>
+            <div class="brand-sub">EMAIL MONITORING</div>
+        </div>
+    </div>
+
+    <!-- Workspace -->
+    <div class="workspace-select">
+        <div class="workspace-icon">♙</div>
+
+        <div>
+            <strong>Operations</strong>
+            <small>Production</small>
+        </div>
+    </div>
+
+    <div class="section-label">WORKSPACE</div>
+
+    <!-- Navigation -->
+    <nav aria-label="Main navigation">
+
+        <!-- Dashboard -->
+        <a asp-controller="Dashboard"
+           asp-action="Index"
+           class="nav-item @(isDashboard ? "active" : "")">
+
+            <span class="nav-icon">▦</span>
+            <span class="nav-text">Dashboard</span>
+        </a>
+
+        <!-- Health -->
+        <a asp-controller="Health"
+           asp-action="Index"
+           class="nav-item @(isHealth ? "active" : "")">
+
+            <span class="nav-icon">▦</span>
+            <span class="nav-text">Health</span>
+        </a>
+
+        <!-- Email Parent -->
+        <div class="sidebar-menu-group">
+
+            <button type="button"
+                    class="nav-item sidebar-parent @(isEmailActive ? "parent-active" : "")"
+                    id="emailMenuToggle"
+                    aria-expanded="@(isEmailActive ? "true" : "false")"
+                    aria-controls="emailSubmenu">
+
+                <span class="nav-icon">✉</span>
+                <span class="nav-text">Email</span>
+                <span class="sidebar-chevron">⌄</span>
+
+            </button>
+
+            <!-- Email Submenu -->
+            <div id="emailSubmenu"
+                 class="sidebar-submenu @(isEmailActive ? "open" : "")">
+
+                <a asp-controller="Email"
+                   asp-action="Queue"
+                   class="nav-item submenu-item @(isEmailQueue ? "active" : "")">
+
+                    <span class="submenu-dot"></span>
+                    <span class="nav-text">Email queue</span>
+
+                </a>
+
+                <a asp-controller="Email"
+                   asp-action="Log"
+                   class="nav-item submenu-item @(isEmailLog ? "active" : "")">
+
+                    <span class="submenu-dot"></span>
+                    <span class="nav-text">Email log</span>
+
+                </a>
+
+            </div>
+
+        </div>
+
+         <!-- Archive Parent -->
+        <div class="sidebar-menu-group">
+
+            <button type="button"
+                    class="nav-item sidebar-parent @(isArchiveActive ? "parent-active" : "")"
+                    id="ArchiveMenuToggle"
+                    aria-expanded="@(isArchiveActive ? "true" : "false")"
+                    aria-controls="ArchiveSubmenu">
+
+                <span class="nav-icon">✉</span>
+                <span class="nav-text">Archive</span>
+                <span class="sidebar-chevron">⌄</span>
+
+            </button>
+
+            <!-- Archive Submenu -->
+            <div id="ArchiveSubmenu"
+                 class="sidebar-submenu @(isArchiveActive ? "open" : "")">
+
+              @*   <a asp-controller="Archive"
+                   asp-action="AccountConfirmation"
+                   class="nav-item submenu-item @(isArchiveAccConfirmation ? "active" : "")">
+
+                    <span class="submenu-dot"></span>
+                    <span class="nav-text">Account Confirmation</span>
+
+                </a> *@
+
+                <a asp-controller="Archive"
+                   asp-action="ECert"
+                   class="nav-item submenu-item @(isArchiveECert ? "active" : "")">
+
+                    <span class="submenu-dot"></span>
+                    <span class="nav-text">E-Cert</span>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- User Maintenance -->
+        <a asp-controller="User"
+           asp-action="Index"
+           class="nav-item @(isUserActive ? "active" : "")">
+
+            <span class="nav-icon">♧</span>
+            <span class="nav-text">User maintenance</span>
+
+        </a>
+
+    </nav>
+
+    <!-- User Profile -->
+    <div class="sidebar-bottom">
+        <div class="avatar">♧</div>
+
+        <div class="user-info">
+            <div class="user-name">Morgan Lee</div>
+            <div class="user-role">Administrator</div>
+        </div>
+    </div>
+
+</aside>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const emailToggle = document.getElementById("emailMenuToggle");
+    const emailSubmenu = document.getElementById("emailSubmenu");
+
+    emailToggle.addEventListener("click", function () {
+
+        const isOpen = emailSubmenu.classList.toggle("open");
+
+        emailToggle.setAttribute("aria-expanded", String(isOpen));
+
+    });
+
+    const ArchiveToggle = document.getElementById("ArchiveMenuToggle");
+    const ArchiveSubmenu = document.getElementById("ArchiveSubmenu");
+
+    ArchiveToggle.addEventListener("click", function () {
+
+        const isOpen = ArchiveSubmenu.classList.toggle("open");
+
+        ArchiveToggle.setAttribute("aria-expanded", String(isOpen));
+
+    });
+
+});
+</script>

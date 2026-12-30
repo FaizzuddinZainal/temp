@@ -1,0 +1,34 @@
+[
+  {
+    "ContainingType": "ECert.Controllers.EcertController",
+    "Method": "GeneratePDF",
+    "RelativePath": "ecert/pdf",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "ECert.Models.ECertRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ECert.Controllers.EcertController",
+    "Method": "SendEcert",
+    "RelativePath": "ecert/send",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "ECert.Models.ECertSendRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

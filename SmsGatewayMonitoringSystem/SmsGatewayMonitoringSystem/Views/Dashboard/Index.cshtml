@@ -1,0 +1,276 @@
+﻿@model SmsGatewayMonitoringSystem.Models.DashboardVm
+
+@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<div class="page-heading">
+
+    <div>
+        <div class="eyebrow">
+            01 / EMAIL OPERATIONS
+        </div>
+
+        <h1>Dashboard</h1>
+
+        <p class="subtitle">
+            Track email delivery, queue health,
+            and failures in one place.
+        </p>
+    </div>
+
+    <select class="date-filter">
+        <option>Last 7 days</option>
+        <option>Last 14 days</option>
+        <option>Last 30 days</option>
+    </select>
+
+</div>
+
+<section class="metrics">
+
+    <div class="card metric">
+        <div class="metric-top">
+            <span>Total processed</span>
+            <span class="metric-icon icon-yellow">✉</span>
+        </div>
+
+        <div class="metric-value">48,219</div>
+
+        <div class="metric-footer">
+            <span class="up">↑ 12.4%</span>
+            vs. previous 7 days
+        </div>
+    </div>
+
+    <div class="card metric">
+        <div class="metric-top">
+            <span>Delivery rate</span>
+            <span class="metric-icon icon-green">⬡</span>
+        </div>
+
+        <div class="metric-value">98.99%</div>
+
+        <div class="metric-footer">
+            <span class="up">↑ 0.3 pp</span>
+            vs. previous 7 days
+        </div>
+    </div>
+
+    <div class="card metric">
+        <div class="metric-top">
+            <span>In queue</span>
+            <span class="metric-icon icon-purple">▤</span>
+        </div>
+
+        <div class="metric-value">128</div>
+
+        <div class="metric-footer">
+            <span class="retry">24 retrying</span>
+            of 128 queued
+        </div>
+    </div>
+
+    <div class="card metric">
+        <div class="metric-top">
+            <span>Failed</span>
+            <span class="metric-icon icon-red">⚠</span>
+        </div>
+
+        <div class="metric-value">222</div>
+
+        <div class="metric-footer">
+            <span class="down">↓ 8.1%</span>
+            vs. previous 7 days
+        </div>
+    </div>
+
+</section>
+
+<!-- ========================================
+     DELIVERY VOLUME & OUTCOMES
+======================================== -->
+<section class="analytics">
+
+    <!-- Delivery Volume -->
+    <div class="card chart-card">
+        <div class="chart-heading">
+            <div>
+                <h2 class="card-title">Delivery volume</h2>
+                <p class="card-subtitle">
+                    Messages processed per day · UTC
+                </p>
+            </div>
+
+            <div class="legend">
+                <span class="dot yellow"></span>Processed
+            </div>
+        </div>
+
+        <svg class="chart"
+             viewBox="0 0 650 195"
+             preserveAspectRatio="none"
+             role="img"
+             aria-label="Delivery volume chart for December 22 to 28">
+
+            <defs>
+                <linearGradient id="areaGradient" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#ffbc59" stop-opacity=".25" />
+                    <stop offset="100%" stop-color="#ffbc59" stop-opacity=".02" />
+                </linearGradient>
+            </defs>
+
+            <!-- Grid -->
+            <line class="grid-line" x1="45" y1="10" x2="635" y2="10" />
+            <line class="grid-line" x1="45" y1="47" x2="635" y2="47" />
+            <line class="grid-line" x1="45" y1="84" x2="635" y2="84" />
+            <line class="grid-line" x1="45" y1="121" x2="635" y2="121" />
+            <line class="grid-line" x1="45" y1="158" x2="635" y2="158" />
+
+            <!-- Y Axis -->
+            <text class="axis-label" x="0" y="14">10k</text>
+            <text class="axis-label" x="0" y="51">7.5k</text>
+            <text class="axis-label" x="0" y="88">5k</text>
+            <text class="axis-label" x="0" y="125">2.5k</text>
+            <text class="axis-label" x="0" y="162">0</text>
+
+            <!-- Area -->
+            <path d="M65 80 L160 67 L255 60 L350 69 L445 48 L540 43 L635 33 L635 158 L65 158 Z"
+                  fill="url(#areaGradient)" />
+
+            <!-- Line -->
+            <polyline class="chart-line"
+                      points="65,80 160,67 255,60 350,69 445,48 540,43 635,33" />
+
+            <!-- Data Points -->
+            <circle class="chart-point" cx="65" cy="80" r="3.5" />
+            <circle class="chart-point" cx="160" cy="67" r="3.5" />
+            <circle class="chart-point" cx="255" cy="60" r="3.5" />
+            <circle class="chart-point" cx="350" cy="69" r="3.5" />
+            <circle class="chart-point" cx="445" cy="48" r="3.5" />
+            <circle class="chart-point" cx="540" cy="43" r="3.5" />
+            <circle class="chart-point" cx="635" cy="33" r="4.5" />
+
+            <!-- X Axis -->
+            <text class="axis-label" x="65" y="182" text-anchor="middle">Dec 22</text>
+            <text class="axis-label" x="160" y="182" text-anchor="middle">Dec 23</text>
+            <text class="axis-label" x="255" y="182" text-anchor="middle">Dec 24</text>
+            <text class="axis-label" x="350" y="182" text-anchor="middle">Dec 25</text>
+            <text class="axis-label" x="445" y="182" text-anchor="middle">Dec 26</text>
+            <text class="axis-label" x="540" y="182" text-anchor="middle">Dec 27</text>
+            <text class="axis-label" x="635" y="182" text-anchor="middle">Dec 28</text>
+        </svg>
+    </div>
+
+    <!-- Delivery Outcomes -->
+    <div class="card outcomes-card">
+        <h2 class="card-title">Delivery outcomes</h2>
+        <p class="card-subtitle">48,219 messages · Last 7 days</p>
+
+        <div class="outcome-value">
+            <strong>98.99%</strong>
+            <span>delivered</span>
+        </div>
+
+        <div class="progress">
+            <div class="progress-delivered"></div>
+            <div class="progress-bounced"></div>
+            <div class="progress-failed"></div>
+        </div>
+
+        <div class="outcome-row">
+            <span><i class="dot green"></i>Delivered</span>
+            <strong>47,731</strong>
+        </div>
+
+        <div class="outcome-row">
+            <span><i class="dot yellow"></i>Bounced</span>
+            <strong>266</strong>
+        </div>
+
+        <div class="outcome-row">
+            <span><i class="dot red"></i>Failed</span>
+            <strong>222</strong>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     RECENT ACTIVITY
+======================================== -->
+<section class="card activity">
+
+    <div class="activity-header">
+        <div>
+            <h2 class="card-title">Recent activity</h2>
+            <p class="card-subtitle">
+                Latest delivery events across all mail streams.
+            </p>
+        </div>
+
+        <a asp-controller="EmailLog"
+           asp-action="Index"
+           class="activity-link">
+            View email log ↗
+        </a>
+    </div>
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>MESSAGE ID</th>
+                    <th>RECIPIENT</th>
+                    <th>SUBJECT</th>
+                    <th>STATUS</th>
+                    <th>TIME (UTC)</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td class="message-id">MSG-84291</td>
+                    <td>maya.chen@example.com</td>
+                    <td class="subject">Your December invoice</td>
+                    <td>
+                        <span class="badge delivered">● Delivered</span>
+                    </td>
+                    <td class="time">09:42:18</td>
+                </tr>
+
+                <tr>
+                    <td class="message-id">MSG-84290</td>
+                    <td>ops@example.com</td>
+                    <td class="subject">Weekly operations digest</td>
+                    <td>
+                        <span class="badge delivered">● Delivered</span>
+                    </td>
+                    <td class="time">09:41:53</td>
+                </tr>
+
+                <tr>
+                    <td class="message-id">MSG-84289</td>
+                    <td>liam.ortiz@example.com</td>
+                    <td class="subject">Verify your email address</td>
+                    <td>
+                        <span class="badge bounced">● Bounced</span>
+                    </td>
+                    <td class="time">09:40:36</td>
+                </tr>
+
+                <tr>
+                    <td class="message-id">MSG-84288</td>
+                    <td>billing@example.com</td>
+                    <td class="subject">Payment receipt</td>
+                    <td>
+                        <span class="badge failed">● Failed</span>
+                    </td>
+                    <td class="time">09:39:02</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</section>
