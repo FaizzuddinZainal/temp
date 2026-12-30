@@ -1,0 +1,106 @@
+@using SmsGatewayMonitoringSystem.Helpers
+@model ArchiveEcertMaturityVm
+
+@functions {
+    public string DisplayValue(string? value)
+    {
+        return string.IsNullOrWhiteSpace(value) ? "-" : value;
+    }
+}
+
+<div class="ecert-details">
+
+    <div class="ecert-section-title">
+        Maturity E-Cert Details
+    </div>
+
+    <div class="ecert-details-grid">
+
+        <div class="ecert-field">
+            <label>GUID</label>
+            <span>@Model.GUID</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Email Type</label>
+            <span>@Model.EmailType</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Email Type Description</label>
+            <span>@StringHelper.GetEmailTypeDescription(Model.EmailType)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Email Address</label>
+            <span>@DisplayValue(Model.EmailAddress)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Reference Number</label>
+            <span>@DisplayValue(Model.RefNo)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Account Number</label>
+            <span>@DisplayValue(Model.AccountNumber)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Product Category</label>
+            <span>@DisplayValue(Model.ProductCategory)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Maturity Date</label>
+            <span>@DisplayValue(Model.MaturityDate)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Status</label>
+            <span>@DisplayValue(Model.Status)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Sent Date</label>
+            <span>@DisplayValue(Model.SentDateTime)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Status</label>
+            <span>@DisplayValue(Model.Status)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Sent Date</label>
+            <span>@DisplayValue(Model.SentDateTime)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Error Code</label>
+            <span>@DisplayValue(Model.ErrorCode)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Error Description</label>
+            <span>@DisplayValue(Model.ErrorDescription)</span>
+        </div>
+
+    </div>
+
+    <div class="ecert-content-section">
+        <label>Email Content</label>
+
+        <div class="ecert-content-box">
+            @if (string.IsNullOrWhiteSpace(Model.EmailContent))
+            {
+                <span>-</span>
+            }
+            else
+            {
+                @Model.EmailContent
+            }
+        </div>
+    </div>
+
+</div>

@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{5DAD9E00-FF8B-1F3F-E371-12E5B199D8BB}|SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem.csproj|c:\\users\\user\\desktop\\temp_project\\temp\\smsgatewaymonitoringsystem\\smsgatewaymonitoringsystem\\helpers\\stringhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DAD9E00-FF8B-1F3F-E371-12E5B199D8BB}|SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem.csproj|solutionrelative:smsgatewaymonitoringsystem\\helpers\\stringhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{5DAD9E00-FF8B-1F3F-E371-12E5B199D8BB}|SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem.csproj|c:\\users\\user\\desktop\\temp_project\\temp\\smsgatewaymonitoringsystem\\smsgatewaymonitoringsystem\\views\\archive\\_ecertplacementrenewaldetails.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{5DAD9E00-FF8B-1F3F-E371-12E5B199D8BB}|SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem.csproj|solutionrelative:smsgatewaymonitoringsystem\\views\\archive\\_ecertplacementrenewaldetails.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
@@ -29,10 +33,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{5DAD9E00-FF8B-1F3F-E371-12E5B199D8BB}|SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem.csproj|c:\\users\\user\\desktop\\temp_project\\temp\\smsgatewaymonitoringsystem\\smsgatewaymonitoringsystem\\views\\archive\\accconfirmation.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{5DAD9E00-FF8B-1F3F-E371-12E5B199D8BB}|SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem.csproj|solutionrelative:smsgatewaymonitoringsystem\\views\\archive\\accconfirmation.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5DAD9E00-FF8B-1F3F-E371-12E5B199D8BB}|SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem.csproj|c:\\users\\user\\desktop\\temp_project\\temp\\smsgatewaymonitoringsystem\\smsgatewaymonitoringsystem\\helpers\\stringhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5DAD9E00-FF8B-1F3F-E371-12E5B199D8BB}|SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem.csproj|solutionrelative:smsgatewaymonitoringsystem\\helpers\\stringhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5DAD9E00-FF8B-1F3F-E371-12E5B199D8BB}|SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem.csproj|c:\\users\\user\\desktop\\temp_project\\temp\\smsgatewaymonitoringsystem\\smsgatewaymonitoringsystem\\views\\email\\queue.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}",
@@ -97,6 +97,36 @@
           "SelectedChildIndex": 12,
           "Children": [
             {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ArchiveController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem\\Controllers\\ArchiveController.cs",
+              "RelativeDocumentMoniker": "SmsGatewayMonitoringSystem\\Controllers\\ArchiveController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem\\Controllers\\ArchiveController.cs",
+              "RelativeToolTip": "SmsGatewayMonitoringSystem\\Controllers\\ArchiveController.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAowEMAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T14:18:46.199Z",
+              "IsPinned": true,
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ECert.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem\\Views\\Archive\\ECert.cshtml",
+              "RelativeDocumentMoniker": "SmsGatewayMonitoringSystem\\Views\\Archive\\ECert.cshtml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem\\Views\\Archive\\ECert.cshtml",
+              "RelativeToolTip": "SmsGatewayMonitoringSystem\\Views\\Archive\\ECert.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAJ0BAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-30T14:32:02.446Z",
+              "IsPinned": true,
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
               "$type": "Bookmark",
               "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
             },
@@ -126,51 +156,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ArchiveController.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem\\Controllers\\ArchiveController.cs",
-              "RelativeDocumentMoniker": "SmsGatewayMonitoringSystem\\Controllers\\ArchiveController.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem\\Controllers\\ArchiveController.cs",
-              "RelativeToolTip": "SmsGatewayMonitoringSystem\\Controllers\\ArchiveController.cs",
-              "ViewState": "AgIAADkAAAAAAAAAAAAowEMAAAATAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-30T14:18:46.199Z",
-              "IsPinned": true,
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "ECert.cshtml",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem\\Views\\Archive\\ECert.cshtml",
-              "RelativeDocumentMoniker": "SmsGatewayMonitoringSystem\\Views\\Archive\\ECert.cshtml",
-              "ToolTip": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem\\Views\\Archive\\ECert.cshtml",
-              "RelativeToolTip": "SmsGatewayMonitoringSystem\\Views\\Archive\\ECert.cshtml",
-              "ViewState": "AgIAADAAAAAAAAAAAAAAAJ0BAAALAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-30T14:32:02.446Z",
-              "IsPinned": true,
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "_ECertMaturityDetails.cshtml",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem\\Views\\Archive\\_ECertMaturityDetails.cshtml",
-              "RelativeDocumentMoniker": "SmsGatewayMonitoringSystem\\Views\\Archive\\_ECertMaturityDetails.cshtml",
-              "ToolTip": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem\\Views\\Archive\\_ECertMaturityDetails.cshtml",
-              "RelativeToolTip": "SmsGatewayMonitoringSystem\\Views\\Archive\\_ECertMaturityDetails.cshtml",
-              "ViewState": "AgIAAEUAAAAAAAAAAAAmwE4AAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-30T16:39:57.013Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "DataTableRequest.cs",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem\\Models\\DataTableRequest.cs",
               "RelativeDocumentMoniker": "SmsGatewayMonitoringSystem\\Models\\DataTableRequest.cs",
@@ -184,7 +170,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "ArchiveECertVm.cs",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem\\Models\\ArchiveECertVm.cs",
               "RelativeDocumentMoniker": "SmsGatewayMonitoringSystem\\Models\\ArchiveECertVm.cs",
@@ -198,13 +184,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "_ECertPlacementRenewalDetails.cshtml",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem\\Views\\Archive\\_ECertPlacementRenewalDetails.cshtml",
               "RelativeDocumentMoniker": "SmsGatewayMonitoringSystem\\Views\\Archive\\_ECertPlacementRenewalDetails.cshtml",
               "ToolTip": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem\\Views\\Archive\\_ECertPlacementRenewalDetails.cshtml",
               "RelativeToolTip": "SmsGatewayMonitoringSystem\\Views\\Archive\\_ECertPlacementRenewalDetails.cshtml",
-              "ViewState": "AgIAALcAAAAAAAAAAAAAAMkAAAAKAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-12-30T16:40:07.681Z",
               "EditorCaption": "",
@@ -212,7 +198,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 0,
               "Title": "StringHelper.cs",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem\\Helpers\\StringHelper.cs",
               "RelativeDocumentMoniker": "SmsGatewayMonitoringSystem\\Helpers\\StringHelper.cs",
@@ -221,6 +207,20 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-30T14:18:25.947Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_ECertMaturityDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem\\Views\\Archive\\_ECertMaturityDetails.cshtml",
+              "RelativeDocumentMoniker": "SmsGatewayMonitoringSystem\\Views\\Archive\\_ECertMaturityDetails.cshtml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem\\Views\\Archive\\_ECertMaturityDetails.cshtml",
+              "RelativeToolTip": "SmsGatewayMonitoringSystem\\Views\\Archive\\_ECertMaturityDetails.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAmwE4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-30T16:39:57.013Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
@@ -254,7 +254,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "AccConfirmation.cshtml",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem\\Views\\Archive\\AccConfirmation.cshtml",
               "RelativeDocumentMoniker": "SmsGatewayMonitoringSystem\\Views\\Archive\\AccConfirmation.cshtml",

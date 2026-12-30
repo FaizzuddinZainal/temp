@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "D:\\work\\gitlab\\bimb-openapi\\projects\\ECert\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{884F6131-7818-4371-B640-5EE60B64A2CA}|ECert\\ECert.csproj|d:\\work\\gitlab\\bimb-openapi\\projects\\ecert\\ecert\\crons\\cronjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{884F6131-7818-4371-B640-5EE60B64A2CA}|ECert\\ECert.csproj|solutionrelative:ecert\\crons\\cronjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{884F6131-7818-4371-B640-5EE60B64A2CA}|ECert\\ECert.csproj|d:\\work\\gitlab\\bimb-openapi\\projects\\ecert\\ecert\\services\\dbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{884F6131-7818-4371-B640-5EE60B64A2CA}|ECert\\ECert.csproj|solutionrelative:ecert\\services\\dbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -55,19 +59,32 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "CronJob.cs",
+              "DocumentMoniker": "D:\\work\\gitlab\\bimb-openapi\\projects\\ECert\\ECert\\Crons\\CronJob.cs",
+              "RelativeDocumentMoniker": "ECert\\Crons\\CronJob.cs",
+              "ToolTip": "D:\\work\\gitlab\\bimb-openapi\\projects\\ECert\\ECert\\Crons\\CronJob.cs",
+              "RelativeToolTip": "ECert\\Crons\\CronJob.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T02:58:14.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "DbService.cs",
               "DocumentMoniker": "D:\\work\\gitlab\\bimb-openapi\\projects\\ECert\\ECert\\Services\\DbService.cs",
               "RelativeDocumentMoniker": "ECert\\Services\\DbService.cs",
               "ToolTip": "D:\\work\\gitlab\\bimb-openapi\\projects\\ECert\\ECert\\Services\\DbService.cs",
               "RelativeToolTip": "ECert\\Services\\DbService.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAzwCoAAAA8AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-10T03:23:29.479Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "appsettings.json",
               "DocumentMoniker": "D:\\work\\gitlab\\bimb-openapi\\projects\\ECert\\ECert\\appsettings.json",
               "RelativeDocumentMoniker": "ECert\\appsettings.json",
@@ -75,12 +92,11 @@
               "RelativeToolTip": "ECert\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-11-10T02:46:12.424Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-10T02:46:12.424Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\work\\gitlab\\bimb-openapi\\projects\\ECert\\ECert\\Program.cs",
               "RelativeDocumentMoniker": "ECert\\Program.cs",
@@ -88,8 +104,7 @@
               "RelativeToolTip": "ECert\\Program.cs",
               "ViewState": "AgIAAA8AAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-10T01:52:42.037Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-10T01:52:42.037Z"
             }
           ]
         },

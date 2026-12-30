@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ECert")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+16c61b43d77eae785d05feeffe13a47d3e004f33")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+04e3c1f1213294a34c5b8ca1dc237d22a0972ff5")]
 [assembly: System.Reflection.AssemblyProductAttribute("ECert")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ECert")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

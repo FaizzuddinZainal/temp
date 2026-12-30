@@ -1,0 +1,204 @@
+@using SmsGatewayMonitoringSystem.Helpers
+@model ArchiveEcertPlacementRenewalVm
+
+@functions {
+    public string DisplayValue(string? value)
+    {
+        return string.IsNullOrWhiteSpace(value) ? "-" : value;
+    }
+}
+
+<div class="ecert-details">
+
+    <div class="ecert-section-title">
+        Placement / Renewal E-Cert Details
+    </div>
+
+    <div class="ecert-details-grid">
+
+        <div class="ecert-field">
+            <label>GUID</label>
+            <span>@Model.GUID</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Email Type</label>
+            <span>@Model.EmailType</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Email Type Description</label>
+            <span>@StringHelper.GetEmailTypeDescription(Model.EmailType)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Email Address</label>
+            <span>@DisplayValue(Model.EmailAddress)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Reference Number</label>
+            <span>@DisplayValue(Model.RefNo)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Account Number</label>
+            <span>@DisplayValue(Model.AccountNumber)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Product Category</label>
+            <span>@DisplayValue(Model.ProductCategory)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Maturity Date</label>
+            <span>@DisplayValue(Model.MaturityDate)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Account Group</label>
+            <span>@DisplayValue(Model.AccountGroup)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Tenure</label>
+            <span>@DisplayValue(Model.Tenure)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Credit To Account</label>
+            <span>@DisplayValue(Model.CreditToAccount)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Principal Amount</label>
+            <span>@DisplayValue(Model.PrincipalAmount)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Renewal Date</label>
+            <span>@DisplayValue(Model.RenewalDate)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Profit Amount</label>
+            <span>@DisplayValue(Model.ProfitAmount)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Profit Rate</label>
+            <span>@DisplayValue(Model.ProfitRate)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Certificate Number</label>
+            <span>@DisplayValue(Model.CertNumber)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Customer Short Name</label>
+            <span>@DisplayValue(Model.CustomerShortName)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>ID Number</label>
+            <span>@DisplayValue(Model.IDNumber)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Profit Disposition</label>
+            <span>@DisplayValue(Model.ProfitDisposition)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Customer Name 1</label>
+            <span>@DisplayValue(Model.CustomerName1)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Customer Name 2</label>
+            <span>@DisplayValue(Model.CustomerName2)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Customer Name 3</label>
+            <span>@DisplayValue(Model.CustomerName3)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Customer Name 4</label>
+            <span>@DisplayValue(Model.CustomerName4)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>CBS Extraction Date</label>
+            <span>@DisplayValue(Model.CBSExtractionDate)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>CBS Extraction Time</label>
+            <span>@DisplayValue(Model.CBSExtractionTime)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>User ID</label>
+            <span>@DisplayValue(Model.UserID)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Status</label>
+            <span>@DisplayValue(Model.Status)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Sent Date</label>
+            <span>@DisplayValue(Model.SentDateTime)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Error Code</label>
+            <span>@DisplayValue(Model.ErrorCode)</span>
+        </div>
+
+        <div class="ecert-field">
+            <label>Error Description</label>
+            <span>@DisplayValue(Model.ErrorDescription)</span>
+        </div>
+
+    </div>
+
+    <div class="ecert-content-section">
+        <label>Email Content</label>
+
+        <div class="ecert-content-box">
+            @if (string.IsNullOrWhiteSpace(Model.EmailContent))
+            {
+                <span>-</span>
+            }
+            else
+            {
+                @Model.EmailContent
+            }
+        </div>
+    </div>
+
+    <div class="ecert-content-section">
+        <label>PDF Preview</label>
+
+        @if (!string.IsNullOrWhiteSpace(Model.PdfContent))
+        {
+            <iframe
+                src="data:application/pdf;base64,@Model.PdfContent"
+                width="100%"
+                height="600px"
+                style="border: 1px solid var(--border); border-radius: 8px;">
+            </iframe>
+        }
+        else
+        {
+            <div class="ecert-content-box">-</div>
+        }
+    </div>
+
+</div>
