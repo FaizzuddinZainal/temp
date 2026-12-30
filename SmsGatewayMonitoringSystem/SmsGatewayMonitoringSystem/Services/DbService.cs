@@ -66,7 +66,8 @@ namespace SmsGatewayMonitoringSystem.Services
             }
         }
 
-        public async Task<(int TotalRecords, int FilteredRecords, List<T> Data)> QueryPaged<T>(string spName,object parameters)
+
+        public async Task<(int TotalRecords, int FilteredRecords, List<T> Data)> QueryPaged<T>(string spName, object parameters)
         {
             try
             {
@@ -81,10 +82,16 @@ namespace SmsGatewayMonitoringSystem.Services
                 using var multi = await connection.QueryMultipleAsync(
                     spName,
                     parameters,
-                    commandType: CommandType.StoredProcedure);
+                    commandType: CommandType.StoredProcedure
+                );
 
-                var totalRecords = await multi.ReadSingleAsync<int>();
-                var filteredRecords = await multi.ReadSingleAsync<int>();
+                // Result set 1: TotalRecords and FilteredRecords
+                var counts = await multi.ReadSingleAsync();
+
+                int totalRecords = counts.TotalRecords;
+                int filteredRecords = counts.FilteredRecords;
+
+                // Result set 2: Paginated records
                 var data = (await multi.ReadAsync<T>()).ToList();
 
                 return (totalRecords, filteredRecords, data);
@@ -94,7 +101,8 @@ namespace SmsGatewayMonitoringSystem.Services
                 logger.LogError(
                     ex,
                     "[QueryPaged][{StoredProcedure}] Database error",
-                    spName);
+                    spName
+                );
 
                 throw;
             }

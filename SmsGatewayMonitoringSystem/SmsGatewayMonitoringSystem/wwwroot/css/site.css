@@ -1392,3 +1392,279 @@ td {
         height: 7px;
     }
 }
+
+
+/* ========================================
+   ECERT ACTION BUTTONS
+======================================== */
+
+.ecert-actions {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    white-space: nowrap;
+}
+
+.ecert-action-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 7px 10px;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 10px;
+    font-weight: 600;
+    transition: all .2s ease;
+    cursor: pointer;
+}
+
+.ecert-action-btn span {
+    font-size: 14px;
+    line-height: 1;
+}
+
+/* View - Neutral / Yellow */
+
+.ecert-view-btn {
+    background: #33291f;
+    color: var(--yellow);
+    border: 1px solid #51402b;
+}
+
+.ecert-view-btn:hover {
+    background: #443522;
+    border-color: var(--yellow);
+}
+
+/* Resend - Green */
+
+.ecert-resend-btn {
+    background: #20382f;
+    color: var(--green);
+    border: 1px solid #315343;
+}
+
+.ecert-resend-btn:hover {
+    background: #294b3b;
+    border-color: var(--green);
+}
+
+/* Keyboard accessibility */
+
+.ecert-action-btn:focus-visible {
+    outline: 2px solid var(--yellow);
+    outline-offset: 3px;
+}
+
+/* ========================================
+   ECERT MODAL
+======================================== */
+
+.ecert-modal-overlay[hidden] {
+    display: none;
+}
+
+.ecert-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(0, 0, 0, .75);
+    backdrop-filter: blur(3px);
+}
+
+.ecert-modal {
+    width: 95%;
+    max-width: 1400px;
+    height: 90vh;
+    max-height: 90vh;
+    overflow-y: auto;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, .4);
+    animation: ecertModalIn .2s ease;
+}
+
+.ecert-modal-small {
+    max-width: 420px;
+}
+
+.ecert-modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 17px 20px;
+    border-bottom: 1px solid var(--border);
+}
+
+.ecert-modal-header h2 {
+    margin: 0;
+    color: var(--text);
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.ecert-modal-close {
+    width: 28px;
+    height: 28px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: transparent;
+    color: var(--muted);
+    font-size: 19px;
+    cursor: pointer;
+}
+
+.ecert-modal-close:hover {
+    background: #303640;
+    color: var(--text);
+}
+
+.ecert-modal-body {
+    padding: 20px;
+    color: var(--text);
+    font-size: 12px;
+}
+
+.ecert-modal-body p {
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+.ecert-modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    padding: 14px 20px;
+    border-top: 1px solid var(--border);
+}
+
+/* Modal buttons */
+
+.ecert-modal-cancel,
+.ecert-modal-confirm {
+    padding: 9px 13px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.ecert-modal-cancel {
+    background: var(--card);
+    color: var(--muted);
+    border: 1px solid var(--border);
+}
+
+.ecert-modal-cancel:hover {
+    background: #252b34;
+    color: var(--text);
+}
+
+.ecert-modal-confirm {
+    background: var(--yellow);
+    color: #17130d;
+    border: 1px solid var(--yellow);
+}
+
+.ecert-modal-confirm:hover {
+    background: #ffd084;
+}
+
+.ecert-modal-confirm:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+}
+
+@keyframes ecertModalIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    .ecert-modal {
+        width: 96%;
+        height: 90vh;
+        max-height: 90vh;
+    }
+
+    .ecert-actions {
+        gap: 5px;
+    }
+}
+
+
+.ecert-details {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.ecert-section-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text);
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+}
+
+.ecert-details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 24px;
+}
+
+.ecert-field {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.ecert-field label,
+.ecert-content-section label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--muted);
+}
+
+.ecert-field span {
+    font-size: 13px;
+    color: var(--text);
+    overflow-wrap: anywhere;
+}
+
+.ecert-content-section {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.ecert-content-box {
+    padding: 14px;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 13px;
+    color: var(--text);
+    max-height: 300px;
+    overflow: auto;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+    .ecert-details-grid {
+        grid-template-columns: 1fr;
+    }
+}

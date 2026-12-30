@@ -5,15 +5,16 @@
 <div class="page-heading">
 
     <div>
+        @*
         <div class="eyebrow">
-            01 / E-CERT
+            ARCHIVE / E-CERT
         </div>
+        *@
 
         <h1>E-Cert</h1>
 
         <p class="subtitle">
-            Track email delivery, queue health,
-            and failures in one place.
+            Monitor E-Cert email delivery and status.
         </p>
     </div>
 
@@ -28,11 +29,11 @@
     <div class="queue-table-header">
 
         <h2 class="card-title">
-            Delivery events
+            Delivery activity
         </h2>
 
         <p class="card-subtitle">
-            Individual delivery outcomes, newest first.
+           Latest E-Cert delivery records.
         </p>
 
     </div>
@@ -48,21 +49,21 @@
             <input type="text"
                    id="logSearch"
                    class="queue-search"
-                   placeholder="Search recipient, subject, or message ID"
+                   placeholder="Search email, account number, product category, batch file or ref no."
                    autocomplete="off" />
 
         </div>
 
         <div class="queue-filters">
 
-            <!-- Status Filter -->
-            <select id="logStatusFilter"
+            <!-- Email Type Filter -->
+            <select id="logEmailTypeFilter"
                     class="queue-filter-select">
 
-                <option value="">All statuses</option>
-                <option value="Delivered">Delivered</option>
-                <option value="Bounced">Bounced</option>
-                <option value="Failed">Failed</option>
+                <option value="all">All email types</option>
+                <option value="AP">Placement</option>
+                <option value="AR">Renewal</option>
+                <option value="AM">Maturity</option>
 
             </select>
 
@@ -70,7 +71,7 @@
             <select id="logDateFilter"
                     class="queue-filter-select">
 
-                <option value="all">Dec 22–28</option>
+                <option value="all">All dates</option>
                 <option value="today">Today</option>
                 <option value="7">Last 7 days</option>
                 <option value="30">Last 30 days</option>
@@ -98,6 +99,7 @@
                     <th>BATCH FILE</th>
                     <th>REFERENCE NO</th>
                     <th>EXTRACTION DATE</th>
+                    <th>ACTION</th>
                 </tr>
             </thead>
 
@@ -110,49 +112,319 @@
 
 </section>
 
-<script>
-    $(document).ready(function () {
+<!-- VIEW ECERT MODAL -->
+<div id="viewECertModal"
+     class="ecert-modal-overlay"
+     hidden>
 
-        var table = $('#eCertTable').DataTable({
+    <div class="ecert-modal">
+
+        <div class="ecert-modal-header">
+            <h2>E-Cert Details</h2>
+
+            <button type="button"
+                    class="ecert-modal-close"
+                    onclick="closeECertModal('viewECertModal')">
+                &times;
+            </button>
+        </div>
+
+        <div class="ecert-modal-body" id="eCertDetails">
+            Loading...
+        </div>
+
+    </div>
+</div>
+
+
+<!-- RESEND ECERT MODAL -->
+<div id="resendECertModal"
+     class="ecert-modal-overlay"
+     hidden>
+
+    <div class="ecert-modal ecert-modal-small">
+
+        <div class="ecert-modal-header">
+            <h2>Resend E-Cert</h2>
+
+            <button type="button"
+                    class="ecert-modal-close"
+                    onclick="closeECertModal('resendECertModal')">
+                &times;
+            </button>
+        </div>
+
+        <div class="ecert-modal-body">
+            <p>
+                Are you sure you want to resend this E-Cert?
+            </p>
+
+            <input type="hidden" id="resendGuid">
+        </div>
+
+        <div class="ecert-modal-footer">
+
+            <button type="button"
+                    class="ecert-modal-cancel"
+                    onclick="closeECertModal('resendECertModal')">
+                Cancel
+            </button>
+
+            <button type="button"
+                    class="ecert-modal-confirm"
+                    id="confirmResendBtn"
+                    onclick="confirmResendECert()">
+                Confirm Resend
+            </button>
+
+        </div>
+
+    </div>
+</div>
+
+<input type="hidden" id="resendRefNo" />
+<input type="hidden" id="resendEmailAddress" />
+<input type="hidden" id="resendMaturityDate" />
+
+
+<script>
+    function openECertModal(id) {
+        $('#' + id).prop('hidden', false);
+    }
+
+    function closeECertModal(id) {
+        $('#' + id).prop('hidden', true);
+    }
+
+    // ==========================================
+    // VIEW ECERT
+    // ==========================================
+    function viewECert(button) {
+        const row = $('#eCertTable')
+            .DataTable()
+            .row($(button).closest('tr'))
+            .data();
+
+        $('#eCertDetails').text('Loading...');
+
+        openECertModal('viewECertModal');
+
+        $.ajax({
+            url: '@Url.Action("ViewECert", "Archive")',
+            type: 'POST',
+            contentType: 'application/json',
+
+            data: JSON.stringify({
+                guid: row.guid,
+                refNo: row.refNo,
+                emailAddress: row.emailAddress,
+                maturityDate: row.maturityDate,
+                emailType: row.emailType
+            }),
+
+            success: function (response) {
+                $('#eCertDetails').html(response);
+            },
+
+            error: function () {
+                $('#eCertDetails').text(
+                    'Unable to load E-Cert details.'
+                );
+            }
+        });
+    }
+
+    // ==========================================
+    // OPEN RESEND CONFIRMATION
+    // ==========================================
+    function resendECert(button) {
+        const row = $('#eCertTable')
+            .DataTable()
+            .row($(button).closest('tr'))
+            .data();
+
+        $('#resendGuid').val(row.guid);
+        $('#resendRefNo').val(row.refNo);
+        $('#resendEmailAddress').val(row.emailAddress);
+        $('#resendMaturityDate').val(row.maturityDate);
+        $('#resendEmailType').val(row.emailType);
+
+        openECertModal('resendECertModal');
+    }
+
+    // ==========================================
+    // CONFIRM RESEND
+    // ==========================================
+    function confirmResendECert() {
+        const btn = $('#confirmResendBtn');
+
+        const request = {
+            guid: $('#resendGuid').val(),
+            refNo: $('#resendRefNo').val(),
+            emailAddress: $('#resendEmailAddress').val(),
+            maturityDate: $('#resendMaturityDate').val(),
+            emailType: $('#resendEmailType').val()
+        };
+
+        btn.prop('disabled', true).text('Processing...');
+
+        $.ajax({
+            url: '@Url.Action("ResendECert", "Archive")',
+            type: 'POST',
+            contentType: 'application/json',
+
+            data: JSON.stringify(request),
+
+            success: function (response) {
+                if (response.success) {
+                    closeECertModal('resendECertModal');
+
+                    $('#eCertTable')
+                        .DataTable()
+                        .ajax.reload(null, false);
+                }
+
+                alert(response.message);
+            },
+
+            error: function () {
+                alert('Unable to resend E-Cert.');
+            },
+
+            complete: function () {
+                btn.prop('disabled', false)
+                    .text('Confirm Resend');
+            }
+        });
+    }
+
+    // ==========================================
+    // CLOSE MODAL ON OUTSIDE CLICK
+    // ==========================================
+    $(document).on('click', '.ecert-modal-overlay', function (e) {
+        if (e.target === this) {
+            $(this).prop('hidden', true);
+        }
+    });
+
+    // ==========================================
+    // CLOSE MODAL ON ESCAPE
+    // ==========================================
+    $(document).on('keydown', function (e) {
+        if (e.key === 'Escape') {
+            $('.ecert-modal-overlay').prop('hidden', true);
+        }
+    });
+
+    // ==========================================
+    // DATATABLE INITIALIZATION
+    // ==========================================
+    $(document).ready(function () {
+        const table = $('#eCertTable').DataTable({
             processing: true,
             serverSide: true,
 
             ajax: {
                 url: '@Url.Action("ECert", "Archive")',
-                type: "POST",
+                type: 'POST',
                 contentType: 'application/json',
+
                 data: function (d) {
+                    d.searchValue = $('#logSearch').val();
+                    d.dateFilter = $('#logDateFilter').val();
+                    d.emailType = $('#logEmailTypeFilter').val();
+
                     return JSON.stringify(d);
                 },
+
                 beforeSend: function () {
                     // showSpinner();
                 },
+
                 complete: function () {
                     // fadeSpinner();
                 },
+
                 error: function (xhr) {
                     console.error('AJAX error', xhr);
                     // fadeSpinner();
                 }
             },
+
             columns: [
                 { data: 'guid' },
                 { data: 'emailAddress' },
-                { data: 'emailType' },
+                { data: 'emailTypeDesc' },
                 { data: 'maturityDate' },
                 { data: 'accountNumber' },
                 { data: 'productCategory' },
                 { data: 'batchFile' },
                 { data: 'refNo' },
                 { data: 'extractionDateTime' },
+
+                // ACTION COLUMN
+                {
+                    data: null,
+                    orderable: false,
+                    searchable: false,
+                    className: 'ecert-action-column',
+
+                    render: function (data, type, row) {
+                        return `
+                            <div class="ecert-actions">
+                                <button type="button"
+                                        class="ecert-action-btn ecert-view-btn"
+                                        onclick="viewECert(this)"
+                                        title="View E-Cert">
+                                    View
+                                </button>
+
+                                @*
+                                <button type="button"
+                                        class="ecert-action-btn ecert-resend-btn"
+                                        onclick="resendECert(this)"
+                                        title="Resend E-Cert">
+                                    Resend
+                                </button>
+                                *@
+                            </div>
+                        `;
+                    }
+                }
             ],
+
             paging: true,
             searching: false,
             info: true,
             lengthChange: true,
-            lengthMenu: [[5, 10, 25, 50, 1000000], [5, 10, 25, 50, "All"]],
-            pageLength: 10,
+
+            lengthMenu: [
+                [5, 10, 25, 50, 1000000],
+                [5, 10, 25, 50, 'All']
+            ],
+
+            pageLength: 10
         });
 
+        // ==========================================
+        // SEARCH FILTER
+        // ==========================================
+        $('#logSearch').on('keyup', function () {
+            table.ajax.reload();
         });
+
+        // ==========================================
+        // DATE FILTER
+        // ==========================================
+        $('#logDateFilter').on('change', function () {
+            table.ajax.reload();
+        });
+
+        // ==========================================
+        // EMAIL TYPE FILTER
+        // ==========================================
+        $('#logEmailTypeFilter').on('change', function () {
+            table.ajax.reload();
+        });
+    });
 </script>

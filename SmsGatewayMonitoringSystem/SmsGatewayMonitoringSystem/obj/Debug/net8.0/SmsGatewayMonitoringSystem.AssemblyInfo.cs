@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SmsGatewayMonitoringSystem")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fb3dbd5f801bade1e6c2958be6986a7dc50e8a56")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+04e3c1f1213294a34c5b8ca1dc237d22a0972ff5")]
 [assembly: System.Reflection.AssemblyProductAttribute("SmsGatewayMonitoringSystem")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SmsGatewayMonitoringSystem")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

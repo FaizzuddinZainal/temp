@@ -10,7 +10,7 @@
         public string Status { get; set; } = "";
         public string ErrorCode { get; set; } = "";
         public string ErrorDescription { get; set; } = "";
-        public DateTime SentDateTime { get; set; }
+        public string? SentDateTime { get; set; }
 
         // Pagination
         //public int TotalRecords { get; set; }
