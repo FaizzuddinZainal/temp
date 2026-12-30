@@ -1,11 +1,12 @@
 ﻿using System.Diagnostics;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using SmsGatewayMonitoringSystem.Models;
 using SmsGatewayMonitoringSystem.Services;
 
 namespace SmsGatewayMonitoringSystem.Controllers
 {
-    //[Authorize]
+    [Authorize]
     public class DashboardController : Controller
     {
         private readonly DbService _db;
@@ -19,10 +20,21 @@ namespace SmsGatewayMonitoringSystem.Controllers
         {
             var dashboard = new DashboardVm();
 
+            // Job health
             dashboard.Jobs = (
                 await _db.Query<JobVm>(
                     "Portal_Health_Check",
                     new { }
+                )).ToList();
+
+            // Hourly email activity
+            dashboard.HourlyEmailActivity = (
+                await _db.Query<HourlyEmailVm>(
+                    "Portal_EmailLog_Hourly",
+                    new
+                    {
+                        ReportDate = DateTime.Today
+                    }
                 )).ToList();
 
             return View(dashboard);

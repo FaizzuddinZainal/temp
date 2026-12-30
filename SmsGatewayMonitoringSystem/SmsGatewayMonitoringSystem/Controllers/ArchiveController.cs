@@ -1,10 +1,12 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
 using SmsGatewayMonitoringSystem.Helpers;
 using SmsGatewayMonitoringSystem.Models;
 using SmsGatewayMonitoringSystem.Services;
 
 namespace SmsGatewayMonitoringSystem.Controllers
 {
+    [Authorize]
     public class ArchiveController : Controller
     {
         private readonly DbService _db;

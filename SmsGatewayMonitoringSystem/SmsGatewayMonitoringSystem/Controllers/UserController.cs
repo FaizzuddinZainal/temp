@@ -1,11 +1,7 @@
-﻿using Microsoft.AspNetCore.Authorization;
-using Microsoft.AspNetCore.Http.HttpResults;
+﻿using System.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
 using SmsGatewayMonitoringSystem.Models;
 using SmsGatewayMonitoringSystem.Services;
-using System.Data;
-using System.Diagnostics;
-using System.Net.NetworkInformation;
 
 namespace SmsGatewayMonitoringSystem.Controllers
 {

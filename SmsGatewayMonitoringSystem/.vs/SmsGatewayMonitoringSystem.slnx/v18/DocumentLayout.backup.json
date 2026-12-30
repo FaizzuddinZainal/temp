@@ -3,32 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5DAD9E00-FF8B-1F3F-E371-12E5B199D8BB}|SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem.csproj|c:\\users\\user\\desktop\\temp_project\\temp\\smsgatewaymonitoringsystem\\smsgatewaymonitoringsystem\\models\\dashboardvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5DAD9E00-FF8B-1F3F-E371-12E5B199D8BB}|SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem.csproj|solutionrelative:smsgatewaymonitoringsystem\\models\\dashboardvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5DAD9E00-FF8B-1F3F-E371-12E5B199D8BB}|SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem.csproj|c:\\users\\user\\desktop\\temp_project\\temp\\smsgatewaymonitoringsystem\\smsgatewaymonitoringsystem\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5DAD9E00-FF8B-1F3F-E371-12E5B199D8BB}|SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem.csproj|solutionrelative:smsgatewaymonitoringsystem\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5DAD9E00-FF8B-1F3F-E371-12E5B199D8BB}|SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem.csproj|c:\\users\\user\\desktop\\temp_project\\temp\\smsgatewaymonitoringsystem\\smsgatewaymonitoringsystem\\wwwroot\\css\\site.css||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{5DAD9E00-FF8B-1F3F-E371-12E5B199D8BB}|SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem.csproj|solutionrelative:smsgatewaymonitoringsystem\\wwwroot\\css\\site.css||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5DAD9E00-FF8B-1F3F-E371-12E5B199D8BB}|SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem.csproj|c:\\users\\user\\desktop\\temp_project\\temp\\smsgatewaymonitoringsystem\\smsgatewaymonitoringsystem\\views\\dashboard\\index.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{5DAD9E00-FF8B-1F3F-E371-12E5B199D8BB}|SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem.csproj|solutionrelative:smsgatewaymonitoringsystem\\views\\dashboard\\index.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5DAD9E00-FF8B-1F3F-E371-12E5B199D8BB}|SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem.csproj|c:\\users\\user\\desktop\\temp_project\\temp\\smsgatewaymonitoringsystem\\smsgatewaymonitoringsystem\\views\\archive\\_ecertplacementrenewaldetails.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{5DAD9E00-FF8B-1F3F-E371-12E5B199D8BB}|SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem.csproj|solutionrelative:smsgatewaymonitoringsystem\\views\\archive\\_ecertplacementrenewaldetails.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{5DAD9E00-FF8B-1F3F-E371-12E5B199D8BB}|SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem.csproj|c:\\users\\user\\desktop\\temp_project\\temp\\smsgatewaymonitoringsystem\\smsgatewaymonitoringsystem\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DAD9E00-FF8B-1F3F-E371-12E5B199D8BB}|SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem.csproj|solutionrelative:smsgatewaymonitoringsystem\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5DAD9E00-FF8B-1F3F-E371-12E5B199D8BB}|SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem.csproj|c:\\users\\user\\desktop\\temp_project\\temp\\smsgatewaymonitoringsystem\\smsgatewaymonitoringsystem\\views\\archive\\ecert.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{5DAD9E00-FF8B-1F3F-E371-12E5B199D8BB}|SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem.csproj|solutionrelative:smsgatewaymonitoringsystem\\views\\archive\\ecert.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5DAD9E00-FF8B-1F3F-E371-12E5B199D8BB}|SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem.csproj|c:\\users\\user\\desktop\\temp_project\\temp\\smsgatewaymonitoringsystem\\smsgatewaymonitoringsystem\\views\\email\\log.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{5DAD9E00-FF8B-1F3F-E371-12E5B199D8BB}|SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem.csproj|solutionrelative:smsgatewaymonitoringsystem\\views\\email\\log.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5DAD9E00-FF8B-1F3F-E371-12E5B199D8BB}|SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem.csproj|c:\\users\\user\\desktop\\temp_project\\temp\\smsgatewaymonitoringsystem\\smsgatewaymonitoringsystem\\wwwroot\\css\\site.css||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{5DAD9E00-FF8B-1F3F-E371-12E5B199D8BB}|SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem.csproj|solutionrelative:smsgatewaymonitoringsystem\\wwwroot\\css\\site.css||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{5DAD9E00-FF8B-1F3F-E371-12E5B199D8BB}|SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem.csproj|c:\\users\\user\\desktop\\temp_project\\temp\\smsgatewaymonitoringsystem\\smsgatewaymonitoringsystem\\models\\dashboardvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DAD9E00-FF8B-1F3F-E371-12E5B199D8BB}|SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem.csproj|solutionrelative:smsgatewaymonitoringsystem\\models\\dashboardvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedHeight": 316,
-          "SelectedChildIndex": 11,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Bookmark",
@@ -70,99 +58,57 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "_ECertPlacementRenewalDetails.cshtml",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem\\Views\\Archive\\_ECertPlacementRenewalDetails.cshtml",
-              "RelativeDocumentMoniker": "SmsGatewayMonitoringSystem\\Views\\Archive\\_ECertPlacementRenewalDetails.cshtml",
-              "ToolTip": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem\\Views\\Archive\\_ECertPlacementRenewalDetails.cshtml",
-              "RelativeToolTip": "SmsGatewayMonitoringSystem\\Views\\Archive\\_ECertPlacementRenewalDetails.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-30T18:39:59.494Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ECert.cshtml",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem\\Views\\Archive\\ECert.cshtml",
-              "RelativeDocumentMoniker": "SmsGatewayMonitoringSystem\\Views\\Archive\\ECert.cshtml",
-              "ToolTip": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem\\Views\\Archive\\ECert.cshtml",
-              "RelativeToolTip": "SmsGatewayMonitoringSystem\\Views\\Archive\\ECert.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-30T18:39:56.107Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Log.cshtml",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem\\Views\\Email\\Log.cshtml",
-              "RelativeDocumentMoniker": "SmsGatewayMonitoringSystem\\Views\\Email\\Log.cshtml",
-              "ToolTip": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem\\Views\\Email\\Log.cshtml",
-              "RelativeToolTip": "SmsGatewayMonitoringSystem\\Views\\Email\\Log.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-30T18:39:51.051Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 0,
               "Title": "site.css",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem\\wwwroot\\css\\site.css",
               "RelativeDocumentMoniker": "SmsGatewayMonitoringSystem\\wwwroot\\css\\site.css",
               "ToolTip": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem\\wwwroot\\css\\site.css",
               "RelativeToolTip": "SmsGatewayMonitoringSystem\\wwwroot\\css\\site.css",
-              "ViewState": "AgIAAHgGAAAAAAAAAAAmwJIGAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAHgBAAAAAAAAAAAWwIMBAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-12-30T18:38:54.579Z",
+              "WhenOpened": "2026-12-30T19:28:50.959Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "DashboardVm.cs",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem\\Models\\DashboardVm.cs",
               "RelativeDocumentMoniker": "SmsGatewayMonitoringSystem\\Models\\DashboardVm.cs",
               "ToolTip": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem\\Models\\DashboardVm.cs",
               "RelativeToolTip": "SmsGatewayMonitoringSystem\\Models\\DashboardVm.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAQwAUAAABNAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-30T18:35:29.506Z",
+              "WhenOpened": "2026-12-30T19:19:44.261Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "DashboardController.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem\\Controllers\\DashboardController.cs",
-              "RelativeDocumentMoniker": "SmsGatewayMonitoringSystem\\Controllers\\DashboardController.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem\\Controllers\\DashboardController.cs",
-              "RelativeToolTip": "SmsGatewayMonitoringSystem\\Controllers\\DashboardController.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAgwBYAAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-30T18:35:17.434Z",
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "SmsGatewayMonitoringSystem\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "SmsGatewayMonitoringSystem\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAFYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-30T19:14:57.134Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem\\Views\\Dashboard\\Index.cshtml",
-              "RelativeDocumentMoniker": "SmsGatewayMonitoringSystem\\Views\\Dashboard\\Index.cshtml",
-              "ToolTip": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem\\Views\\Dashboard\\Index.cshtml",
-              "RelativeToolTip": "SmsGatewayMonitoringSystem\\Views\\Dashboard\\Index.cshtml",
-              "ViewState": "AgIAABMAAAAAAAAAAAAAwCYAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-30T18:28:30.314Z",
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "SmsGatewayMonitoringSystem\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\temp_project\\temp\\SmsGatewayMonitoringSystem\\SmsGatewayMonitoringSystem\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "SmsGatewayMonitoringSystem\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAADwvyUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T19:14:54.333Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }

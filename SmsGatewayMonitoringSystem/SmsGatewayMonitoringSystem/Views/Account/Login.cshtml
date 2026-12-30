@@ -15,17 +15,17 @@
             <div class="login-brand-icon">✉</div>
 
             <div>
-                <div class="login-brand-name">RelayOps</div>
+                <div class="login-brand-name">SMS Gateway</div>
                 <div class="login-brand-sub">EMAIL MONITORING</div>
             </div>
         </div>
 
         <!-- Main Content -->
         <div class="login-hero">
-
+            @*
             <div class="login-eyebrow">
                 <span>●</span> EMAIL OPERATIONS CONSOLE
-            </div>
+            </div>*@
 
             <h1>
                 Know where every<br />
@@ -96,18 +96,19 @@
 
         </div>
 
+        @*
         <!-- Footer -->
         <div class="login-left-footer">
             <span>© 2026 RelayOps</span>
             <span>WORKSPACE ACCESS</span>
-        </div>
+        </div>*@
 
     </section>
 
 
     <!-- RIGHT PANEL -->
     <section class="login-right">
-
+        @*
         <div class="login-right-header">
 
             <span>OPERATIONS WORKSPACE</span>
@@ -117,19 +118,20 @@
             </span>
 
         </div>
+        *@
 
         <div class="login-form-container">
 
             <div class="login-form-heading">
-
+                @*
                 <div class="login-eyebrow">
                     WORKSPACE SIGN-IN
                 </div>
-
+                *@
                 <h2>Sign in</h2>
 
                 <p>
-                    Use your work email to open RelayOps.
+                   
                 </p>
 
             </div>
@@ -144,25 +146,25 @@
                 <div asp-validation-summary="ModelOnly"
                      class="login-validation"></div>
 
-                <!-- Email -->
+                <!-- UserName -->
                 <div class="login-form-group">
 
-                    <label asp-for="Email">
-                        Work email
+                    <label asp-for="UserName">
+                        Username
                     </label>
 
                     <div class="login-input-wrapper">
 
                         <span class="login-input-icon">✉</span>
 
-                        <input asp-for="Email"
-                               type="email"
-                               placeholder="you@example.com"
+                        <input asp-for="UserName"
+                               type="text"
+                               placeholder="Enter your username"
                                autocomplete="username" />
 
                     </div>
 
-                    <span asp-validation-for="Email"
+                    <span asp-validation-for="UserName"
                           class="login-field-error"></span>
 
                 </div>
@@ -198,6 +200,7 @@
 
                 </div>
 
+                @*
                 <!-- Options -->
                 <div class="login-options">
 
@@ -213,6 +216,7 @@
                     </a>
 
                 </div>
+                *@
 
                 <!-- Submit -->
                 <button type="submit"
@@ -226,18 +230,22 @@
 
             </form>
 
+            @*
             <div class="login-contact">
                 Need access?
                 <a href="mailto:administrator@example.com">
                     Contact your administrator
                 </a>
             </div>
+            *@
 
         </div>
 
+        @*
         <div class="login-right-footer">
             For authorized workspace users only.
         </div>
+        *@
 
     </section>
 

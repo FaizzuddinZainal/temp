@@ -65,7 +65,7 @@ namespace SmsGatewayMonitoringSystem.Controllers
             {
                 ModelState.AddModelError(
                     "",
-                    "Invalid email or password."
+                    "Invalid username or password."
                 );
 
                 return View(model);
@@ -114,7 +114,7 @@ namespace SmsGatewayMonitoringSystem.Controllers
                 principal,
                 new AuthenticationProperties
                 {
-                    IsPersistent = model.RememberMe,
+                    //IsPersistent = model.RememberMe,
                     ExpiresUtc = DateTimeOffset.UtcNow.AddHours(8)
                 }
             );

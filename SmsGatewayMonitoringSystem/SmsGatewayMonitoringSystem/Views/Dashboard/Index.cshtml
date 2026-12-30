@@ -5,6 +5,8 @@
     ViewData["Title"] = "Dashboard";
 }
 
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
 <div class="page-heading">
 
     <div>
@@ -79,6 +81,27 @@
 
 </section>
 
+<section class="analytics">
+     <div class="card chart-card">
+        <div class="chart-heading">
+            <div>
+                <h2 class="card-title">Email Sending Activity</h2>
+                <p class="card-subtitle">
+                    Hourly email delivery volume - @DateTime.Today.ToString("dd MMM yyyy")
+                </p>
+            </div>
+
+            <div class="legend">
+                <span class="dot yellow"></span>Processed
+            </div>
+        </div>
+        <br>
+        <div class="activity-chart">
+            <canvas id="emailActivityChart"></canvas>
+        </div>
+
+    </div>
+</section>
 
 @*
 <section class="metrics">
@@ -250,7 +273,6 @@
 
 </section>
 
-
 <!-- ========================================
      RECENT ACTIVITY
 ======================================== -->
@@ -330,3 +352,112 @@
 </section>
 
 *@
+
+<script>
+
+    const labels = @Html.Raw(
+        System.Text.Json.JsonSerializer.Serialize(
+            Model.HourlyEmailActivity.Select(x => x.HourLabel)
+        )
+    );
+
+    const emailData = @Html.Raw(
+        System.Text.Json.JsonSerializer.Serialize(
+            Model.HourlyEmailActivity.Select(x => x.TotalSent)
+        )
+    );
+
+    const ctx = document.getElementById('emailActivityChart');
+
+    new Chart(ctx, {
+
+        type: 'line',
+
+        data: {
+            labels: labels,
+
+            datasets: [{
+                label: 'Emails Sent',
+
+                data: emailData,
+
+                borderColor: '#D6A83E',
+                backgroundColor: 'rgba(214, 168, 62, 0.10)',
+
+                borderWidth: 2,
+
+                fill: true,
+
+                tension: 0.35,
+
+                pointRadius: 3,
+                pointHoverRadius: 6,
+
+                pointBackgroundColor: '#D6A83E',
+
+                pointBorderColor: '#ffffff',
+                pointBorderWidth: 2
+            }]
+        },
+
+        options: {
+
+            responsive: true,
+
+            maintainAspectRatio: false,
+
+            interaction: {
+                intersect: false,
+                mode: 'index'
+            },
+
+            plugins: {
+
+                legend: {
+                    display: false
+                },
+
+                tooltip: {
+                    callbacks: {
+                        label: function(context) {
+                            return context.parsed.y.toLocaleString()
+                                + ' emails sent';
+                        }
+                    }
+                }
+
+            },
+
+            scales: {
+
+                x: {
+                    grid: {
+                        display: false
+                    },
+
+                    ticks: {
+                        maxRotation: 0,
+                        autoSkip: false
+                    }
+                },
+
+                y: {
+                    beginAtZero: true,
+
+                    ticks: {
+                        precision: 0
+                    },
+
+                    title: {
+                        display: true,
+                        text: 'Number of emails'
+                    }
+                }
+
+            }
+
+        }
+
+    });
+
+</script>
